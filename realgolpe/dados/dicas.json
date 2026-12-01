@@ -6,7 +6,8 @@
     "Número novo pedindo dinheiro: ligue para o número antigo antes.",
     "Ninguém paga para receber: prêmio, empréstimo, indenização ou ação judicial.",
     "Preço bom demais para ser verdade normalmente é golpe.",
-    "Pressa é ferramenta de golpista. Pare, respire e confirme."
+    "Pressa é ferramenta de golpista. Pare, respire e confirme.",
+    "Link de dinheiro fácil, mesmo vindo de amigo, é golpe até que se prove o contrário."
   ],
   "secoes": [
     {
@@ -37,6 +38,10 @@
         {
           "titulo": "Olhe o nome do recebedor",
           "texto": "Se o Pix for para um nome diferente do da pessoa que pediu, pare."
+        },
+        {
+          "titulo": "Amigo mandou ‘ganhei, testa aí’?",
+          "texto": "A conta dele pode ter sido invadida e a mensagem disparada para todos. Pergunte por ligação antes de clicar — e avise a pessoa."
         }
       ]
     },
@@ -153,6 +158,14 @@
         {
           "titulo": "Segurança do WhatsApp só pelo app",
           "texto": "Ninguém do ‘suporte’ manda link para redefinir sua verificação em duas etapas."
+        },
+        {
+          "titulo": "Nunca empreste sua conta",
+          "texto": "Ceder conta, chave Pix ou CPF para receber dinheiro de outros é crime e pode bloquear todos os seus bens."
+        },
+        {
+          "titulo": "Veja os aparelhos conectados",
+          "texto": "No WhatsApp, abra Dispositivos conectados de vez em quando e desconecte o que não reconhecer."
         }
       ]
     },
@@ -200,6 +213,10 @@
     {
       "titulo": "Vigie seu CPF",
       "texto": "Consulte o Registrato do Banco Central para ver contas e empréstimos abertos no seu nome."
+    },
+    {
+      "titulo": "Cuidado com o ‘golpe dentro do golpe’",
+      "texto": "Quem procura você prometendo recuperar o dinheiro mediante taxa está aplicando outro golpe."
     }
   ]
 }

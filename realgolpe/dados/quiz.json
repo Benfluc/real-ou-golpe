@@ -158,5 +158,45 @@
     "resposta": "golpe",
     "explicacao": "Banco não faz teste de Pix nem cadastra chave por telefone.",
     "golpe_id": "falsa-central"
+  },
+  {
+    "id": 21,
+    "canal": "WhatsApp",
+    "situacao": "Um amigo manda: ‘ganhei 300 reais aqui agora, testa aí e vê se consegue também’ com um link.",
+    "resposta": "golpe",
+    "explicacao": "Provavelmente a conta dele foi invadida. Ligue para ele antes de clicar.",
+    "golpe_id": "link-ganhei-testa-ai"
+  },
+  {
+    "id": 22,
+    "canal": "Instagram",
+    "situacao": "Um perfil oferece R$ 500 por semana para você ‘só receber umas transferências’ na sua conta e repassar.",
+    "resposta": "golpe",
+    "explicacao": "É aluguel de conta (conta laranja). Além de golpe, quem cede a conta pode responder por crime.",
+    "golpe_id": "conta-laranja"
+  },
+  {
+    "id": 23,
+    "canal": "E-mail",
+    "situacao": "Depois de cair num golpe, você recebe e-mail de uma ‘empresa’ dizendo que já localizou seu dinheiro e só falta pagar a taxa de liberação.",
+    "resposta": "golpe",
+    "explicacao": "É o golpe da recuperação: um segundo golpe na mesma vítima.",
+    "golpe_id": "golpe-recuperacao"
+  },
+  {
+    "id": 24,
+    "canal": "App do Bolsa Família",
+    "situacao": "Você abre o aplicativo oficial do Bolsa Família, que baixou da loja, e confere a data do próximo pagamento.",
+    "resposta": "real",
+    "explicacao": "Consultar pelo app oficial, por iniciativa sua, é o caminho seguro. O perigo é o link recebido por SMS.",
+    "golpe_id": null
+  },
+  {
+    "id": 25,
+    "canal": "WhatsApp",
+    "situacao": "Uma tia pede: ‘vota na minha neta no concurso, é só confirmar com o código que chega no seu celular’.",
+    "resposta": "golpe",
+    "explicacao": "O ‘código do voto’ é o código do seu WhatsApp. A conta da sua tia provavelmente foi invadida.",
+    "golpe_id": "vote-no-amigo"
   }
 ]

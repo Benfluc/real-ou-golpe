@@ -38,7 +38,7 @@
     },
     {
       "id": "ia",
-      "nome": "Inteligência artificial e deepfakes",
+      "nome": "Tecnologia, IA e deepfakes",
       "icone": "🤖"
     },
     {
@@ -1180,6 +1180,472 @@
           "url": "https://www.tjsc.jus.br/web/servidor/dicas-de-ti/-/asset_publisher/0rjJEBzj2Oes/content/conheca-os-principais-golpes-praticados-na-internet"
         }
       ]
+    },
+    {
+      "id": "link-ganhei-testa-ai",
+      "titulo": "Link de dinheiro fácil vindo de conhecido (‘ganhei, testa aí’)",
+      "categoria": "whatsapp",
+      "risco": "alto",
+      "resumo": "Um amigo, parente ou grupo manda um link dizendo que ganhou dinheiro (‘ganhei R$ 300, testa aí e vê se consegue também’). Normalmente a conta dele foi invadida e a mensagem é disparada sozinha para todos os contatos. O link leva a site falso, cadastro que rouba dados, plataforma de aposta ou pedido de ‘taxa para sacar’.",
+      "como_funciona": [
+        "A conta de alguém conhecido é invadida ou clonada.",
+        "O golpista manda a mesma mensagem para todos os contatos e grupos, com um link.",
+        "O site promete dinheiro, prêmio, cashback ou ‘saldo liberado’ e pede cadastro, CPF, código, Pix de ‘ativação’ ou que você baixe um app.",
+        "Quem entra pode ter a própria conta invadida e vira o próximo a espalhar o link."
+      ],
+      "sinais": [
+        "Mensagem curta e animada com valor (‘ganhei 300’, ‘caiu 500 aqui’) e um link.",
+        "Jeito de escrever diferente do habitual da pessoa.",
+        "Pedido para ‘testar’, ‘se cadastrar’ ou ‘ver se consegue também’.",
+        "O mesmo texto aparece em vários grupos."
+      ],
+      "protecao": [
+        "Não clique. Pergunte à pessoa por ligação se foi ela mesma que mandou.",
+        "Avise o contato: a conta dele provavelmente foi invadida.",
+        "Nenhum site paga dinheiro ‘só por testar’."
+      ],
+      "regra_de_ouro": "Amigo mandou link de dinheiro fácil? Ligue para ele antes de clicar.",
+      "exemplo": "Gente, ganhei 300 reais aqui agora, testa aí e vê se consegue também 👉 bit.ly/premio-caixa",
+      "fontes": [
+        {
+          "nome": "ES Hoje — golpe no WhatsApp usa contas invadidas para espalhar links",
+          "url": "https://eshoje.com.br/?p=908645"
+        },
+        {
+          "nome": "Jornal Contábil — links enviados por contatos",
+          "url": "https://jornalcontabil.com.br/noticia/golpes-de-transferencia-de-dinheiro-conheca-os-principais-e-como-evita-los/amp/"
+        }
+      ]
+    },
+    {
+      "id": "vote-no-amigo",
+      "titulo": "Falsa votação (‘vota no meu sobrinho’) que rouba o WhatsApp",
+      "categoria": "whatsapp",
+      "risco": "alto",
+      "resumo": "Um contato pede que você vote num concurso para ajudar alguém. O link de votação faz você vincular seu WhatsApp a um aparelho do golpista ou digitar o código de verificação.",
+      "como_funciona": [
+        "Mensagem de conhecido: ‘vota na minha sobrinha, é rapidinho’.",
+        "A página pede seu número e depois um código, ou mostra um QR Code para ‘confirmar o voto’.",
+        "Na verdade você autoriza um novo ‘dispositivo vinculado’ e o golpista passa a usar sua conta."
+      ],
+      "sinais": [
+        "Votação que pede número de telefone, código ou leitura de QR Code.",
+        "Link fora de sites conhecidos.",
+        "Pressa: ‘a votação acaba hoje’."
+      ],
+      "protecao": [
+        "Votação de verdade não precisa do seu código do WhatsApp.",
+        "Confira em Configurações > Dispositivos conectados se há aparelho que você não reconhece e desconecte.",
+        "Ative a confirmação em duas etapas."
+      ],
+      "regra_de_ouro": "Voto não pede código nem QR Code do seu WhatsApp.",
+      "exemplo": "Oi! Vota na minha sobrinha no concurso de desenho? É rapidinho, só confirmar com o código que chega: votacao-concurso.site",
+      "fontes": [
+        {
+          "nome": "Malwarebytes — golpe ‘vote no meu amigo’ (ago/2026)",
+          "url": "https://www.malwarebytes.com/pt-br/blog/scams/2026/08/whatsapp-account-takeover-scam-asks-you-to-vote-for-my-friend"
+        }
+      ]
+    },
+    {
+      "id": "whatsapp-premium",
+      "titulo": "Falso ‘WhatsApp Gold’, ‘Premium’ ou atualização por link",
+      "categoria": "whatsapp",
+      "risco": "medio",
+      "resumo": "Mensagem oferece uma versão especial do WhatsApp (Gold, Premium, Plus) ou uma atualização obrigatória. O arquivo é um vírus que rouba dados e senhas bancárias.",
+      "como_funciona": [
+        "Mensagem diz que existe uma versão com recursos exclusivos.",
+        "Pede para baixar um arquivo por link, fora da loja oficial.",
+        "O app instalado espiona o celular."
+      ],
+      "sinais": [
+        "Versão ‘especial’ do WhatsApp.",
+        "Download fora da Play Store/App Store.",
+        "Arquivo .apk."
+      ],
+      "protecao": [
+        "O WhatsApp só se atualiza pela loja oficial.",
+        "Não instale aplicativos recebidos por mensagem."
+      ],
+      "regra_de_ouro": "Atualização de app só pela loja oficial.",
+      "exemplo": "Chegou o WhatsApp Gold! Novas funções exclusivas, baixe agora antes que saia do ar: whatsapp-gold.apk",
+      "fontes": [
+        {
+          "nome": "PagBank — tipos de golpes pelo WhatsApp",
+          "url": "https://blog.pagbank.com.br/tipos-de-golpes-pelo-whatsapp"
+        }
+      ]
+    },
+    {
+      "id": "pesquisa-brinde",
+      "titulo": "Falsa pesquisa com brinde de marca famosa",
+      "categoria": "whatsapp",
+      "risco": "medio",
+      "resumo": "Mensagem diz que uma marca conhecida está comemorando aniversário e dando kits, cestas ou dinheiro para quem responder uma pesquisa. No fim, pedem frete, dados do cartão ou que você repasse para 10 grupos.",
+      "como_funciona": [
+        "Pesquisa rápida com logotipo de marca famosa.",
+        "Você ‘ganha’ ao final e precisa pagar frete ou informar dados.",
+        "Pedem para compartilhar com contatos para liberar o prêmio."
+      ],
+      "sinais": [
+        "Brinde de marca que exige pagamento ou compartilhamento.",
+        "Nome da marca escrito errado ou endereço estranho.",
+        "Contador regressivo e ‘estoque acabando’."
+      ],
+      "protecao": [
+        "Confira a promoção no site oficial da marca.",
+        "Não pague frete de brinde.",
+        "Não repasse a mensagem."
+      ],
+      "regra_de_ouro": "Brinde que cobra frete ou pede para repassar é golpe.",
+      "exemplo": "Natura 50 anos: responda a pesquisa rápida e ganhe um kit de R$ 500! Depois compartilhe com 5 grupos para liberar.",
+      "fontes": [
+        {
+          "nome": "Avast — como identificar golpes no WhatsApp",
+          "url": "https://www.avast.com/pt-br/c-identify-whatsapp-scams"
+        }
+      ]
+    },
+    {
+      "id": "apostas-plataforma-pagando",
+      "titulo": "Apostas e ‘plataforma pagando’ (tigrinho, aviãozinho)",
+      "categoria": "trabalho",
+      "risco": "alto",
+      "resumo": "Perfis e mensagens mostram ganhos em jogos de cassino online, ‘horários pagantes’ e ‘plataformas novas pagando muito’. As plataformas costumam ser ilegais e manipuladas: deixam ganhar no começo e travam o saque, ou cobram ‘taxa para sacar’.",
+      "como_funciona": [
+        "Influenciador ou conhecido mostra print de saldo alto.",
+        "Indica uma ‘plataforma nova’ e um ‘horário pagante’.",
+        "Você deposita, ganha um pouco e, ao sacar, pedem nova taxa ou depósito mínimo maior.",
+        "Também circulam sites falsos de ‘devolução de saldo de bets’ que cobram taxa."
+      ],
+      "sinais": [
+        "‘Plataforma nova pagando’, ‘horário pagante’, ‘bug da plataforma’.",
+        "Bônus de cadastro e indicação.",
+        "Taxa ou depósito para liberar saque."
+      ],
+      "protecao": [
+        "Ganho garantido em aposta não existe.",
+        "Só use casas de aposta autorizadas pelo governo (domínio .bet.br).",
+        "Nunca pague para sacar."
+      ],
+      "regra_de_ouro": "Aposta não é renda. Plataforma que cobra para sacar é golpe.",
+      "exemplo": "Plataforma nova pagando MUITO! Fiz 800 no horário pagante das 14h, cadastra pelo meu link e ganha bônus de 50.",
+      "fontes": [
+        {
+          "nome": "Sigma — golpe da devolução de saldo de bets",
+          "url": "https://sigma.world/pt-br/news/golpe-pix-saldo-bets/"
+        }
+      ]
+    },
+    {
+      "id": "conta-laranja",
+      "titulo": "Aluguel de conta bancária (conta laranja)",
+      "categoria": "trabalho",
+      "risco": "alto",
+      "resumo": "Oferecem dinheiro para você ‘emprestar’, alugar ou vender sua conta bancária, ou para receber e repassar transferências. A conta é usada para movimentar dinheiro de golpes — e quem cede a conta responde criminalmente.",
+      "como_funciona": [
+        "Anúncio ou mensagem: ‘ganhe R$ 500 só para receber uns pagamentos na sua conta’.",
+        "Pedem acesso ao app, senha ou que você repasse valores que vão cair.",
+        "O dinheiro que cai é de vítimas de golpes."
+      ],
+      "sinais": [
+        "Pagamento para usar sua conta, chave Pix ou CPF.",
+        "Pedido para receber e repassar dinheiro de terceiros.",
+        "Pedido de senha ou acesso ao seu app do banco."
+      ],
+      "protecao": [
+        "Nunca empreste, alugue ou venda sua conta, documentos ou senhas.",
+        "Recebeu depósito inesperado com pedido de repasse? Fale com o banco.",
+        "Ceder conta para movimentar dinheiro de crime pode dar prisão."
+      ],
+      "regra_de_ouro": "Sua conta é só sua: emprestar conta é crime.",
+      "exemplo": "Oportunidade: pago R$ 500 por semana só pra você receber umas transferências na sua conta e repassar. Sem risco!",
+      "fontes": [
+        {
+          "nome": "Consumidor Moderno — Itaú alerta para aluguel de contas",
+          "url": "https://consumidormoderno.com.br/itau-alerta-golpes-contas-bancarias/"
+        },
+        {
+          "nome": "Finsiders — nova lei sobre contas laranja",
+          "url": "https://finsidersbrasil.com.br/noticias-sobre-fintechs/fraudes/nova-lei-golpes-fraudes-digitais-e-contas-laranjas/%20"
+        },
+        {
+          "nome": "Sicredi — riscos de emprestar a conta",
+          "url": "https://www.sicredi.com.br/site/blog/seguranca/conta-laranja-entenda-riscos-emprestar-conta-bancaria/"
+        }
+      ]
+    },
+    {
+      "id": "golpe-recuperacao",
+      "titulo": "Falsa recuperação de dinheiro perdido em golpe",
+      "categoria": "justica",
+      "risco": "alto",
+      "resumo": "Depois que alguém cai em um golpe, aparece uma ‘empresa’, ‘advogado’, ‘hacker’ ou ‘órgão’ prometendo recuperar o dinheiro — mediante uma taxa. É um segundo golpe na mesma vítima.",
+      "como_funciona": [
+        "Contato inesperado de quem sabe que você foi vítima.",
+        "Garante que já localizou ou recuperou o valor.",
+        "Cobra ‘taxa de processamento’, ‘imposto’ ou ‘custas’ antes de devolver."
+      ],
+      "sinais": [
+        "Promessa de recuperação garantida.",
+        "Pagamento antecipado para devolver dinheiro.",
+        "Uso de nome de banco, Banco Central ou polícia."
+      ],
+      "protecao": [
+        "Recuperação se pede pelo seu banco (MED do Pix), Procon, Banco Central ou um advogado que você mesmo escolheu.",
+        "Ninguém sério cobra adiantado garantindo devolução.",
+        "Desconfie de quem procurou você."
+      ],
+      "regra_de_ouro": "Quem cobra para devolver o dinheiro do golpe está dando outro golpe.",
+      "exemplo": "Sabemos que você perdeu R$ 3.200 no golpe do Pix. Nossa equipe já localizou o valor; para liberar a devolução, pague a taxa de processamento de R$ 280.",
+      "fontes": [
+        {
+          "nome": "WeLiveSecurity (ESET) — falsos serviços de recuperação",
+          "url": "https://www.welivesecurity.com/pt/golpes-fraudes/recovery-scams-os-falsos-servicos-de-recuperacao-de-dinheiro-apos-um-golpe/"
+        },
+        {
+          "nome": "Mais Goiás — golpe dentro do golpe",
+          "url": "https://www.maisgoias.com.br/blogs/descomplicando/golpe-com-pix-ou-boleto-veja-quando-e-possivel-reaver-o-dinheiro/"
+        }
+      ]
+    },
+    {
+      "id": "falso-beneficio-social",
+      "titulo": "Falso Bolsa Família, Auxílio Gás, FGTS e ‘saque social’",
+      "categoria": "governo",
+      "risco": "alto",
+      "resumo": "SMS e WhatsApp dizem que seu benefício foi suspenso, que há ‘bônus’ ou ‘valor liberado’ (Bolsa Família, Auxílio Gás, FGTS, PIS) e mandam um link para recadastrar ou sacar — às vezes cobrando taxa.",
+      "como_funciona": [
+        "Mensagem de ‘recadastramento urgente’ ou ‘benefício extra liberado’.",
+        "Link para site que imita o governo ou a Caixa.",
+        "Pedem dados, senha do Caixa Tem ou uma taxa para liberar o valor."
+      ],
+      "sinais": [
+        "Link por SMS sobre benefício.",
+        "Taxa para liberar benefício.",
+        "Ameaça de corte imediato."
+      ],
+      "protecao": [
+        "O Bolsa Família não envia links por SMS.",
+        "Consulte só pelos apps oficiais (Bolsa Família, Caixa Tem, FGTS) ou no CRAS.",
+        "Benefício oficial não cobra taxa."
+      ],
+      "regra_de_ouro": "Benefício do governo não cobra taxa e não chega por link.",
+      "exemplo": "CAIXA: seu Bolsa Família foi suspenso. Faça o recadastramento de emergência hoje para não perder o benefício: caixa-beneficio.online",
+      "fontes": [
+        {
+          "nome": "Gazeta SP — falso cancelamento do Bolsa Família",
+          "url": "https://www.gazetasp.com.br/economia/alerta-de-golpe-criminosos-usam-falso-cancelamento-do-bolsa-familia-para-hackear-contas/"
+        },
+        {
+          "nome": "Diario de Pernambuco — MDS e Caixa não enviam links por SMS",
+          "url": "https://diariodepernambuco.com.br/dpmais/todos-os-brasileiros-que-recebem-bolsa-familia-precisam-ler-isso/"
+        },
+        {
+          "nome": "meutudo — golpe do saque social",
+          "url": "https://meutudo.com.br/blog/noticias/2025/05/15/golpe-do-saque-social-causa-prejuizo-e-ja-fez-varias-vitimas-em-todo-o-pais/"
+        }
+      ]
+    },
+    {
+      "id": "conta-luz-agua",
+      "titulo": "Falsa cobrança, desconto ou corte de luz e água",
+      "categoria": "governo",
+      "risco": "medio",
+      "resumo": "Mensagens em nome da distribuidora de energia ou da companhia de água avisam corte iminente por débito, oferecem desconto para pagar hoje ou ‘reembolso’ — e mandam boleto, Pix ou link falso.",
+      "como_funciona": [
+        "Aviso de corte ‘ainda hoje’ por conta atrasada.",
+        "Desconto especial para pagar via Pix agora.",
+        "Link para ‘segunda via’ ou ‘reembolso’."
+      ],
+      "sinais": [
+        "Ameaça de corte com pagamento imediato por Pix.",
+        "Recebedor diferente da companhia.",
+        "Link que não é do site oficial."
+      ],
+      "protecao": [
+        "Confira débitos no app ou site oficial da distribuidora.",
+        "Leia o nome do recebedor antes de pagar.",
+        "Desligamento tem aviso formal na fatura."
+      ],
+      "regra_de_ouro": "Conta de luz ou água: pague só pelo app, site oficial ou fatura.",
+      "exemplo": "AVISO: consta débito na sua conta de energia. O corte será realizado hoje. Evite o desligamento pagando com 40% de desconto via Pix.",
+      "fontes": []
+    },
+    {
+      "id": "chantagem-email",
+      "titulo": "Chantagem por e-mail (‘invadi seu computador’)",
+      "categoria": "ia",
+      "risco": "medio",
+      "resumo": "E-mail ameaçador diz que um hacker invadiu sua câmera ou computador, tem vídeos ou fotos suas e vai enviá-los aos seus contatos se você não pagar — geralmente em bitcoin. Às vezes cita uma senha antiga sua, vazada na internet, para parecer real.",
+      "como_funciona": [
+        "Ameaça de divulgar ‘vídeos’ ou ‘segredos’.",
+        "Prazo de 24 a 48 horas.",
+        "Pagamento em criptomoeda."
+      ],
+      "sinais": [
+        "Ameaça de expor você para contatos.",
+        "Pedido de pagamento em bitcoin ou cripto.",
+        "Cita uma senha antiga para assustar."
+      ],
+      "protecao": [
+        "Não responda e não pague: na maioria dos casos não existe vídeo nenhum.",
+        "Se a senha citada ainda for usada, troque-a e ative a verificação em duas etapas.",
+        "Guarde o e-mail e, se houver ameaça real, registre boletim de ocorrência."
+      ],
+      "regra_de_ouro": "Ameaça por e-mail pedindo bitcoin é blefe: não pague.",
+      "exemplo": "Eu invadi seu computador e tenho acesso à sua câmera. Se não pagar US$ 500 em bitcoin em 48 horas, vou enviar o vídeo para todos os seus contatos.",
+      "fontes": []
+    },
+    {
+      "id": "suporte-tecnico-virus",
+      "titulo": "Falso alerta de vírus e falso suporte técnico",
+      "categoria": "ia",
+      "risco": "medio",
+      "resumo": "Uma janela ou mensagem diz que seu celular ou computador está infectado e manda ligar para um ‘suporte’ ou instalar um ‘antivírus’. O suporte cobra pelo conserto ou instala programa de acesso remoto.",
+      "como_funciona": [
+        "Pop-up com alarme e logotipo de empresa conhecida.",
+        "Número de telefone para ‘suporte’.",
+        "Pedido de instalar programa ou dar acesso remoto."
+      ],
+      "sinais": [
+        "Aviso de vírus em site ou mensagem, não no seu antivírus.",
+        "Pedido para ligar para um número.",
+        "Cobrança para ‘limpar’ o aparelho."
+      ],
+      "protecao": [
+        "Feche a página; não ligue para o número.",
+        "Use só o antivírus que você mesmo instalou.",
+        "Nunca dê acesso remoto a desconhecidos."
+      ],
+      "regra_de_ouro": "Alerta de vírus com telefone para ligar é golpe.",
+      "exemplo": "ALERTA: seu celular está infectado com 3 vírus e sua conta bancária corre risco. Ligue agora para o suporte técnico 0800 444 1234.",
+      "fontes": []
+    },
+    {
+      "id": "troca-chip",
+      "titulo": "Troca de chip e falsa portabilidade de número",
+      "categoria": "banco",
+      "risco": "alto",
+      "resumo": "Golpistas transferem sua linha para outro chip (fingindo ser você na operadora) ou convencem você a passar um código de ‘portabilidade’. Com seu número, recebem códigos de SMS e acessam WhatsApp e bancos.",
+      "como_funciona": [
+        "Ligação da ‘operadora’ pedindo código para ‘manter sua linha’.",
+        "De repente seu celular fica sem sinal.",
+        "Em seguida chegam alertas de acesso ao banco ou ao WhatsApp."
+      ],
+      "sinais": [
+        "Celular sem sinal do nada.",
+        "Pedido de código de portabilidade ou ativação de chip.",
+        "Mensagens de que seu número foi ativado em outro aparelho."
+      ],
+      "protecao": [
+        "Nunca passe códigos de portabilidade ou ativação.",
+        "Se ficar sem sinal sem motivo, ligue para a operadora de outro telefone.",
+        "Use app autenticador ou verificação em duas etapas em vez de SMS quando possível."
+      ],
+      "regra_de_ouro": "Código de chip ou portabilidade é como senha: não passe.",
+      "exemplo": "Olá, aqui é da sua operadora. Sua linha será cancelada por atualização do chip. Para manter seu número, me informe o código de portabilidade que enviamos.",
+      "fontes": []
+    },
+    {
+      "id": "ingresso-falso",
+      "titulo": "Ingressos falsos para shows e jogos",
+      "categoria": "compras",
+      "risco": "medio",
+      "resumo": "Perfis vendem ingressos esgotados ou ‘de última hora’ por Pix. O ingresso é falso, já foi usado ou nem existe.",
+      "como_funciona": [
+        "Evento esgotado e alguém ‘com sobra’.",
+        "Pagamento só por Pix e pressa.",
+        "Print do ingresso como ‘prova’."
+      ],
+      "sinais": [
+        "Venda fora da plataforma oficial.",
+        "Preço abaixo ou muito acima, mas só Pix.",
+        "Vendedor sem histórico."
+      ],
+      "protecao": [
+        "Compre na bilheteria oficial ou em plataforma de revenda com garantia.",
+        "Desconfie de print: ingresso pode ser duplicado.",
+        "Nunca pague antes de ter a transferência oficial do ingresso."
+      ],
+      "regra_de_ouro": "Ingresso só no site oficial ou revenda com garantia.",
+      "exemplo": "Tenho 2 ingressos pro show de sábado que tá esgotado, faço 300 cada no Pix, mas tem que ser agora que tem mais gente querendo.",
+      "fontes": []
+    },
+    {
+      "id": "passagens-milhas",
+      "titulo": "Passagens, pacotes e milhas baratas demais",
+      "categoria": "compras",
+      "risco": "medio",
+      "resumo": "Agências e ‘vendedores de milhas’ falsos oferecem passagens e pacotes muito baratos, cobram por Pix e somem. Às vezes emitem uma reserva que é cancelada depois.",
+      "como_funciona": [
+        "Anúncio com passagem a preço muito abaixo do normal.",
+        "Pagamento por Pix a pessoa física.",
+        "‘Emissão’ demora ou o localizador some."
+      ],
+      "sinais": [
+        "Preço muito abaixo do site da companhia.",
+        "Venda de milhas por desconhecidos.",
+        "Pagamento fora de agência registrada."
+      ],
+      "protecao": [
+        "Consulte o localizador direto no site da companhia aérea.",
+        "Compre de agências cadastradas no Cadastur.",
+        "Desconfie de pressa e de pagamento só por Pix."
+      ],
+      "regra_de_ouro": "Confira a passagem no site da companhia antes de pagar.",
+      "exemplo": "Passagem ida e volta São Paulo–Lisboa por R$ 1.290 com milhas! Últimas vagas, pagamento só no Pix.",
+      "fontes": []
+    },
+    {
+      "id": "entrega-presente",
+      "titulo": "Falsa entrega de presente com ‘taxa’ na maquininha",
+      "categoria": "pessoal",
+      "risco": "medio",
+      "resumo": "Alguém liga ou aparece dizendo que há um presente, cesta ou flores para você. Para entregar, cobra uma pequena ‘taxa’ no cartão, na maquininha — que na verdade registra um valor alto ou copia o cartão.",
+      "como_funciona": [
+        "Aviso de presente inesperado.",
+        "Taxa pequena de entrega ‘só no cartão’.",
+        "Maquininha com visor escondido ou insistência em segurar seu cartão."
+      ],
+      "sinais": [
+        "Presente que exige pagamento do destinatário.",
+        "Pagamento só no cartão, na porta.",
+        "Pressa e distração."
+      ],
+      "protecao": [
+        "Presente não tem taxa para quem recebe.",
+        "Não passe o cartão em maquininha de desconhecido na porta de casa.",
+        "Confirme com quem teria mandado."
+      ],
+      "regra_de_ouro": "Presente que cobra taxa na porta é golpe.",
+      "exemplo": "Boa tarde, tenho uma cesta de café da manhã para entregar para a senhora, só falta pagar a taxa de entrega de R$ 9,90 no cartão.",
+      "fontes": []
+    },
+    {
+      "id": "limpa-nome",
+      "titulo": "Falsa renegociação de dívida (‘limpe seu nome’)",
+      "categoria": "banco",
+      "risco": "medio",
+      "resumo": "Mensagens e anúncios usam nomes de feirões e birôs de crédito para oferecer descontos enormes em dívidas. O boleto ou Pix vai para o golpista e a dívida continua.",
+      "como_funciona": [
+        "Oferta de quitar dívida com 90% de desconto.",
+        "Boleto ou Pix enviado por mensagem.",
+        "Uso de nome de Serasa, bancos ou programas do governo."
+      ],
+      "sinais": [
+        "Desconto altíssimo só ‘hoje’.",
+        "Recebedor diferente do credor.",
+        "Contato que você não procurou."
+      ],
+      "protecao": [
+        "Negocie só pelos canais oficiais do credor ou da plataforma de renegociação.",
+        "Confira o recebedor do boleto.",
+        "Consulte a dívida digitando o site oficial."
+      ],
+      "regra_de_ouro": "Renegocie dívida só pelo canal oficial do credor.",
+      "exemplo": "Limpe seu nome hoje! Sua dívida de R$ 4.800 pode ser quitada por R$ 290 no Feirão. Pague via Pix até as 18h.",
+      "fontes": []
     }
   ],
   "estatisticas": [

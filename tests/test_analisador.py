@@ -148,3 +148,41 @@ def test_corrente_com_link_e_suspeita():
 def test_estatisticas_tem_fonte():
     for e in base.carregar_catalogo()["estatisticas"]:
         assert e["url"].startswith("https://")
+
+
+# ----------------------------------------------- ampliação (dez/2026)
+@pytest.mark.parametrize("texto", [
+    'me mandaram um link falando "ganhei 300$ testa ai e ve se consegue também"',
+    "ganhei 300 reais testa ai",
+    "caiu 500 conto aqui, entra no link",
+    "Recebi um link de um amigo dizendo que ganhou dinheiro",
+    "Pago R$ 500 por semana pra você receber umas transferências na sua conta e repassar",
+    "Localizamos o dinheiro que você perdeu no golpe, pague a taxa de liberação para receber",
+    "CAIXA: seu Bolsa Família foi suspenso, faça o recadastramento no link caixa-beneficio.online",
+    "Plataforma nova pagando muito no tigrinho, deposita 30 pelo meu link",
+    "Vota na minha sobrinha no concurso? É só confirmar com o código que chega",
+    "Eu invadi seu computador. Pague 500 dólares em bitcoin ou vou mandar o vídeo para seus contatos",
+    "Seu celular está infectado com vírus, ligue para o suporte técnico 0800 444 1234",
+    "Baixe o WhatsApp Gold pelo link e tenha funções exclusivas",
+])
+def test_golpes_ampliados(texto):
+    assert analisador.analisar(texto).veredito == "golpe", texto
+
+
+@pytest.mark.parametrize("texto", [
+    "Ganhei 300 reais de aumento no trabalho, vamos comemorar sábado?",
+    "Comprei os ingressos do cinema pelo app, já estão no seu e-mail.",
+    "Te mandei o link da reunião de amanhã às 10h.",
+    "Paguei a conta de luz pelo app do banco.",
+    "Mãe, consegui! Passei no concurso, te ligo mais tarde.",
+    "Vou levar o presente da Ana no sábado.",
+    "Meu chip novo chegou, já ativei.",
+    "Vamos votar na reunião de condomínio na quinta.",
+])
+def test_legitimos_ampliados(texto):
+    assert analisador.analisar(texto).veredito == "sem_sinais", texto
+
+
+def test_nenhum_exemplo_do_catalogo_passa_sem_sinais():
+    for g in base.golpes():
+        assert analisador.analisar(g["exemplo"]).veredito != "sem_sinais", g["id"]
