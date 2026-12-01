@@ -8,6 +8,7 @@ e abrir http://127.0.0.1:5000
 
 from __future__ import annotations
 
+import hashlib
 import os
 
 from flask import Flask, abort, jsonify, render_template, request
@@ -22,9 +23,16 @@ def criar_app() -> Flask:
     app.config["JSON_AS_ASCII"] = False
     app.json.ensure_ascii = False
 
+    # Versão do CSS (hash do conteúdo): muda a cada alteração e evita que
+    # navegadores e a CDN continuem servindo o arquivo antigo.
+    css = os.path.join(app.static_folder, "style.css")
+    with open(css, "rb") as arquivo:
+        versao_css = hashlib.md5(arquivo.read()).hexdigest()[:10]
+
     @app.context_processor
     def globais():
         return {
+            "versao_css": versao_css,
             "categorias": base.categorias(),
             "categorias_por_id": base.categorias_por_id(),
             "atualizado_em": base.carregar_catalogo()["atualizado_em"],
