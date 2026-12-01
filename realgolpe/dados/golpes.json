@@ -1,15 +1,51 @@
 {
   "atualizado_em": "2026-12-01",
   "categorias": [
-    {"id": "banco", "nome": "Bancos e cartões", "icone": "🏦"},
-    {"id": "pix", "nome": "Pix e pagamentos", "icone": "💸"},
-    {"id": "whatsapp", "nome": "WhatsApp e redes sociais", "icone": "💬"},
-    {"id": "compras", "nome": "Compras e vendas online", "icone": "🛒"},
-    {"id": "governo", "nome": "Falsos órgãos públicos", "icone": "🏛️"},
-    {"id": "trabalho", "nome": "Emprego, renda e investimentos", "icone": "💼"},
-    {"id": "justica", "nome": "Justiça e advogados", "icone": "⚖️"},
-    {"id": "ia", "nome": "Inteligência artificial e deepfakes", "icone": "🤖"},
-    {"id": "pessoal", "nome": "Família, amor e emergências", "icone": "❤️"}
+    {
+      "id": "banco",
+      "nome": "Bancos e cartões",
+      "icone": "🏦"
+    },
+    {
+      "id": "pix",
+      "nome": "Pix e pagamentos",
+      "icone": "💸"
+    },
+    {
+      "id": "whatsapp",
+      "nome": "WhatsApp e redes sociais",
+      "icone": "💬"
+    },
+    {
+      "id": "compras",
+      "nome": "Compras e vendas online",
+      "icone": "🛒"
+    },
+    {
+      "id": "governo",
+      "nome": "Falsos órgãos públicos",
+      "icone": "🏛️"
+    },
+    {
+      "id": "trabalho",
+      "nome": "Emprego, renda e investimentos",
+      "icone": "💼"
+    },
+    {
+      "id": "justica",
+      "nome": "Justiça e advogados",
+      "icone": "⚖️"
+    },
+    {
+      "id": "ia",
+      "nome": "Inteligência artificial e deepfakes",
+      "icone": "🤖"
+    },
+    {
+      "id": "pessoal",
+      "nome": "Família, amor e emergências",
+      "icone": "❤️"
+    }
   ],
   "golpes": [
     {
@@ -28,18 +64,34 @@
         "Ligação que você não pediu, mesmo que o número pareça ser do banco.",
         "Pedido de senha, token, código de SMS ou dados do cartão.",
         "Pressão para resolver ‘agora’, senão a conta será bloqueada.",
-        "Pedido para transferir dinheiro para uma ‘conta segura’ ou fazer um ‘Pix de teste’."
+        "Pedido para transferir dinheiro para uma ‘conta segura’ ou fazer um ‘Pix de teste’.",
+        "Oferta de ‘ajuda’ para cadastrar ou regularizar sua chave Pix por telefone."
       ],
       "protecao": [
         "Desligue. Banco não liga pedindo senha, token, código ou transferência.",
         "Ligue você mesmo para o número do verso do cartão ou use o app oficial — de preferência de outro telefone.",
-        "Nunca digite a senha no teclado do telefone durante uma ligação."
+        "Nunca digite a senha no teclado do telefone durante uma ligação.",
+        "Chave Pix se cadastra sozinho, dentro do app do banco. Ninguém precisa ligar para ‘ajudar’."
       ],
       "regra_de_ouro": "Banco nunca pede senha, token, código ou transferência para ‘proteger’ sua conta.",
       "exemplo": "Boa tarde, aqui é da Central de Segurança do seu banco. Identificamos uma compra suspeita. Para cancelar, preciso que confirme sua senha e o token que vai chegar por SMS.",
       "fontes": [
-        {"nome": "Agência Brasil / Febraban — golpe do falso gerente (mar/2026)", "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-03/febraban-alerta-sobre-golpe-do-falso-gerente"},
-        {"nome": "Fast Company Brasil — 10 golpes mais aplicados (Febraban)", "url": "https://fastcompanybrasil.com/money/10-golpes-mais-aplicados-contra-clientes-de-bancos/"}
+        {
+          "nome": "Agência Brasil / Febraban — golpe do falso gerente (mar/2026)",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-03/febraban-alerta-sobre-golpe-do-falso-gerente"
+        },
+        {
+          "nome": "Fast Company Brasil — 10 golpes mais aplicados (Febraban)",
+          "url": "https://fastcompanybrasil.com/money/10-golpes-mais-aplicados-contra-clientes-de-bancos/"
+        },
+        {
+          "nome": "TIC/UFRJ — Pix: 6 golpes",
+          "url": "https://seguranca.tic.ufrj.br/noticias/pix-6-golpes/"
+        },
+        {
+          "nome": "Sicredi — golpes mais comuns e como evitar",
+          "url": "https://www.sicredi.com.br/site/blog/seguranca/golpes-mais-comuns-conheca-dicas-evita/"
+        }
       ]
     },
     {
@@ -67,7 +119,10 @@
       "regra_de_ouro": "Para checar uma compra, use o app ou o número do verso do cartão — nunca o contato que veio na mensagem.",
       "exemplo": "BANCO: Compra aprovada R$ 4.879,90 em MAGAZINE ONLINE. Não reconhece? Ligue agora 0800 591 2287 para cancelar.",
       "fontes": [
-        {"nome": "Agência Brasil / Febraban — golpe do falso gerente (mar/2026)", "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-03/febraban-alerta-sobre-golpe-do-falso-gerente"}
+        {
+          "nome": "Agência Brasil / Febraban — golpe do falso gerente (mar/2026)",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-03/febraban-alerta-sobre-golpe-do-falso-gerente"
+        }
       ]
     },
     {
@@ -94,7 +149,14 @@
       "regra_de_ouro": "Banco nunca manda motoboy, portador ou funcionário buscar cartão.",
       "exemplo": "Senhor, seu cartão foi clonado. Corte ao meio sem danificar o chip e nosso portador vai até sua casa recolher hoje ainda para a perícia.",
       "fontes": [
-        {"nome": "Fast Company Brasil — 10 golpes mais aplicados (Febraban)", "url": "https://fastcompanybrasil.com/money/10-golpes-mais-aplicados-contra-clientes-de-bancos/"}
+        {
+          "nome": "Fast Company Brasil — 10 golpes mais aplicados (Febraban)",
+          "url": "https://fastcompanybrasil.com/money/10-golpes-mais-aplicados-contra-clientes-de-bancos/"
+        },
+        {
+          "nome": "Sicredi — golpes mais comuns e como evitar",
+          "url": "https://www.sicredi.com.br/site/blog/seguranca/golpes-mais-comuns-conheca-dicas-evita/"
+        }
       ]
     },
     {
@@ -122,12 +184,15 @@
       "regra_de_ouro": "Ninguém do banco pede para instalar aplicativo ou controlar seu celular.",
       "exemplo": "Para concluir a atualização de segurança, baixe o aplicativo de proteção neste link e me informe o código de 9 dígitos que vai aparecer.",
       "fontes": [
-        {"nome": "Idec — golpe do celular invadido", "url": "https://idec.org.br/dicas-e-direitos/golpe-do-celular-invadido-como-se-prevenir"}
+        {
+          "nome": "Idec — golpe do celular invadido",
+          "url": "https://idec.org.br/dicas-e-direitos/golpe-do-celular-invadido-como-se-prevenir"
+        }
       ]
     },
     {
       "id": "phishing-banco",
-      "titulo": "SMS ou e-mail com link para ‘atualizar’ cadastro, token ou chave Pix",
+      "titulo": "SMS, e-mail ou site falso (phishing) para ‘atualizar’ cadastro, token ou chave Pix",
       "categoria": "banco",
       "risco": "alto",
       "resumo": "Mensagem com aparência oficial diz que seu token expirou, seu cadastro está desatualizado ou sua chave Pix será bloqueada. O link leva a um site falso, idêntico ao do banco.",
@@ -139,7 +204,9 @@
       "sinais": [
         "Link encurtado ou com endereço estranho.",
         "Ameaça de bloqueio, prazo curto, ‘último aviso’.",
-        "Pede senha ou dados completos do cartão em um site."
+        "Pede senha ou dados completos do cartão em um site.",
+        "Você digitou um endereço e foi parar em outro, ou o nome do site tem letras trocadas.",
+        "O site pede para abrir arquivo ou instalar programa."
       ],
       "protecao": [
         "Não clique. Abra o app ou digite o endereço do banco você mesmo.",
@@ -148,7 +215,12 @@
       ],
       "regra_de_ouro": "Banco não manda link para você ‘atualizar’ senha, token ou cadastro.",
       "exemplo": "Seu token de segurança expira hoje. Evite o bloqueio da conta atualizando em: https://bit.ly/atualiza-token-seguro",
-      "fontes": []
+      "fontes": [
+        {
+          "nome": "TJSC — Conheça os principais golpes praticados na internet",
+          "url": "https://www.tjsc.jus.br/web/servidor/dicas-de-ti/-/asset_publisher/0rjJEBzj2Oes/content/conheca-os-principais-golpes-praticados-na-internet"
+        }
+      ]
     },
     {
       "id": "falso-emprestimo",
@@ -164,7 +236,8 @@
       "sinais": [
         "Pagamento antecipado para liberar crédito.",
         "Crédito ‘garantido’ mesmo com nome sujo.",
-        "Uso indevido do nome da Febraban ou de bancos conhecidos."
+        "Uso indevido do nome da Febraban ou de bancos conhecidos.",
+        "Oferta de crédito que você não pediu, feita por telefone ou mensagem."
       ],
       "protecao": [
         "Empréstimo de verdade desconta tarifas do valor liberado — não pede depósito antes.",
@@ -174,7 +247,18 @@
       "regra_de_ouro": "Pediu dinheiro antes de liberar empréstimo? É golpe.",
       "exemplo": "Parabéns! Seu crédito de R$ 15.000 foi aprovado mesmo com restrição. Para liberar, pague a taxa de seguro de R$ 389 via Pix.",
       "fontes": [
-        {"nome": "Folha BV / Febraban — alerta sobre falso empréstimo", "url": "https://www.folhabv.com.br/?p=677161"}
+        {
+          "nome": "Folha BV / Febraban — alerta sobre falso empréstimo",
+          "url": "https://www.folhabv.com.br/?p=677161"
+        },
+        {
+          "nome": "Sicredi — golpes mais comuns e como evitar",
+          "url": "https://www.sicredi.com.br/site/blog/seguranca/golpes-mais-comuns-conheca-dicas-evita/"
+        },
+        {
+          "nome": "TJSC — Conheça os principais golpes praticados na internet",
+          "url": "https://www.tjsc.jus.br/web/servidor/dicas-de-ti/-/asset_publisher/0rjJEBzj2Oes/content/conheca-os-principais-golpes-praticados-na-internet"
+        }
       ]
     },
     {
@@ -227,7 +311,14 @@
       "regra_de_ouro": "Devolução de Pix, só pelo botão ‘Devolver’ do app — nunca para outra chave.",
       "exemplo": "Oi, desculpa, fiz um Pix de R$ 850 pra você por engano! Pode devolver nessa chave aqui que é da minha mãe? Preciso urgente.",
       "fontes": [
-        {"nome": "Serasa — golpes com Pix", "url": "https://www.serasa.com.br/premium/blog/golpes-e-fraudes-com-pix/"}
+        {
+          "nome": "Serasa — golpes com Pix",
+          "url": "https://www.serasa.com.br/premium/blog/golpes-e-fraudes-com-pix/"
+        },
+        {
+          "nome": "Sicredi — golpes mais comuns e como evitar",
+          "url": "https://www.sicredi.com.br/site/blog/seguranca/golpes-mais-comuns-conheca-dicas-evita/"
+        }
       ]
     },
     {
@@ -249,12 +340,24 @@
       "protecao": [
         "Só entregue depois de ver o dinheiro no extrato do app, nunca pelo comprovante.",
         "Pix é instantâneo: se não caiu, não foi pago.",
-        "Desconfie de quem paga ‘sem pechinchar’ e com pressa."
+        "Desconfie de quem paga ‘sem pechinchar’ e com pressa.",
+        "Confira o pagamento na sua conta ou no site do sistema de pagamento — e-mails de ‘pagamento aprovado’ também podem ser falsos."
       ],
       "regra_de_ouro": "Comprovante não é dinheiro. Confira no extrato.",
       "exemplo": "Pronto, fiz o Pix, segue o comprovante! Pode mandar o motoboy buscar o celular? Às vezes demora umas horas pra cair.",
       "fontes": [
-        {"nome": "Serasa — golpes com Pix (Pix agendado)", "url": "https://www.serasa.com.br/premium/blog/golpes-e-fraudes-com-pix/"}
+        {
+          "nome": "Serasa — golpes com Pix (Pix agendado)",
+          "url": "https://www.serasa.com.br/premium/blog/golpes-e-fraudes-com-pix/"
+        },
+        {
+          "nome": "TJSC — Conheça os principais golpes praticados na internet",
+          "url": "https://www.tjsc.jus.br/web/servidor/dicas-de-ti/-/asset_publisher/0rjJEBzj2Oes/content/conheca-os-principais-golpes-praticados-na-internet"
+        },
+        {
+          "nome": "Sicredi — golpes mais comuns e como evitar",
+          "url": "https://www.sicredi.com.br/site/blog/seguranca/golpes-mais-comuns-conheca-dicas-evita/"
+        }
       ]
     },
     {
@@ -262,13 +365,15 @@
       "titulo": "Boleto ou QR Code adulterado",
       "categoria": "pix",
       "risco": "medio",
-      "resumo": "Boletos e QR Codes falsos parecem verdadeiros, mas o dinheiro vai para o golpista. Chegam por e-mail, WhatsApp ou até impressos e colados por cima do QR Code verdadeiro.",
+      "resumo": "Boletos e QR Codes falsos parecem verdadeiros, mas o dinheiro vai para o golpista. Chegam por e-mail, SMS ou WhatsApp com seus dados reais, são colados por cima do QR Code verdadeiro ou até trocados em vídeos de lives beneficentes.",
       "como_funciona": [
         "Você recebe um boleto de conta que realmente tem (luz, escola, condomínio, plano).",
         "O código de barras ou QR leva o pagamento para outra pessoa.",
-        "Só depois você descobre que a conta original continua em aberto."
+        "Só depois você descobre que a conta original continua em aberto.",
+        "Em lives de doação, criminosos republicam a transmissão trocando o QR Code da causa pelo deles."
       ],
       "sinais": [
+        "Cobrança que você não reconhece, mesmo trazendo seu nome, CPF e o logotipo de uma empresa conhecida.",
         "Na tela de pagamento, o nome do recebedor é de pessoa ou empresa desconhecida.",
         "Boleto recebido por canal que a empresa não costuma usar.",
         "Valor ou vencimento diferente do habitual."
@@ -276,11 +381,21 @@
       "protecao": [
         "Antes de confirmar, leia o nome e o CNPJ/CPF do recebedor no app.",
         "Prefira emitir a segunda via no site ou app oficial da empresa.",
-        "Em lojas, confira se o QR Code não é um adesivo colado por cima."
+        "Em lojas, confira se o QR Code não é um adesivo colado por cima.",
+        "Para doar, use apenas o QR Code ou a chave divulgados nos canais oficiais da causa ou do artista."
       ],
       "regra_de_ouro": "Antes de pagar, leia quem vai receber o dinheiro.",
       "exemplo": "Segue em anexo a 2ª via atualizada do seu boleto de condomínio com desconto para pagamento até hoje.",
-      "fontes": []
+      "fontes": [
+        {
+          "nome": "Sicredi — golpes mais comuns e como evitar",
+          "url": "https://www.sicredi.com.br/site/blog/seguranca/golpes-mais-comuns-conheca-dicas-evita/"
+        },
+        {
+          "nome": "TIC/UFRJ — Pix: 6 golpes",
+          "url": "https://seguranca.tic.ufrj.br/noticias/pix-6-golpes/"
+        }
+      ]
     },
     {
       "id": "whatsapp-clonado",
@@ -290,6 +405,7 @@
       "resumo": "Criminosos tentam ativar o seu WhatsApp em outro aparelho e, para isso, precisam do código de 6 dígitos que chega por SMS. Se você passar o código, eles tomam sua conta e pedem dinheiro aos seus contatos.",
       "como_funciona": [
         "Alguém se passa por loja, pesquisa, consultório ou até um amigo e diz que vai mandar um código ‘de confirmação’.",
+        "Também se passam por órgãos de saúde ou empresas para pedir o código ‘de cadastro’.",
         "Ou diz: ‘te mandei um código por engano, me repassa?’.",
         "Com o código, o criminoso ativa seu WhatsApp e passa a pedir Pix para sua família."
       ],
@@ -306,7 +422,18 @@
       "regra_de_ouro": "Código que chegou no seu celular é só seu. Ninguém precisa dele.",
       "exemplo": "Olá! Para confirmar seu agendamento, enviamos um código de 6 dígitos por SMS. Pode me informar o código, por favor?",
       "fontes": [
-        {"nome": "Correio Braziliense / Febraban — golpes mais reportados", "url": "https://www.correiobraziliense.com.br/cbradar/alerta-importante-para-quem-possui-conta-bancaria-em-2025/"}
+        {
+          "nome": "Correio Braziliense / Febraban — golpes mais reportados",
+          "url": "https://www.correiobraziliense.com.br/cbradar/alerta-importante-para-quem-possui-conta-bancaria-em-2025/"
+        },
+        {
+          "nome": "TIC/UFRJ — Pix: 6 golpes",
+          "url": "https://seguranca.tic.ufrj.br/noticias/pix-6-golpes/"
+        },
+        {
+          "nome": "Sicredi — golpes mais comuns e como evitar",
+          "url": "https://www.sicredi.com.br/site/blog/seguranca/golpes-mais-comuns-conheca-dicas-evita/"
+        }
       ]
     },
     {
@@ -330,12 +457,24 @@
         "Não confie só na foto: veja se o contato está salvo e se há histórico de conversa.",
         "Ligue para o número antigo da pessoa ou faça uma chamada de vídeo.",
         "Faça uma pergunta que só a pessoa saberia responder.",
-        "Combine uma palavra-código com a família."
+        "Combine uma palavra-código com a família.",
+        "Diminua o que fica público nas redes: fotos e nomes de familiares alimentam esse golpe."
       ],
       "regra_de_ouro": "Número novo pedindo dinheiro? Ligue para o número antigo antes de qualquer Pix.",
       "exemplo": "Oi mãe, troquei de número, salva esse. To com um problema, preciso pagar um boleto hoje ainda e meu app travou. Faz pra mim? Amanhã te devolvo.",
       "fontes": [
-        {"nome": "Correio Braziliense — golpes do Pix em alta (jul/2026)", "url": "https://www.correiobraziliense.com.br/aqui/?p=33458"}
+        {
+          "nome": "Correio Braziliense — golpes do Pix em alta (jul/2026)",
+          "url": "https://www.correiobraziliense.com.br/aqui/?p=33458"
+        },
+        {
+          "nome": "TIC/UFRJ — Pix: 6 golpes",
+          "url": "https://seguranca.tic.ufrj.br/noticias/pix-6-golpes/"
+        },
+        {
+          "nome": "g1 — os golpes virtuais que mais fazem os brasileiros perder dinheiro (mai/2025)",
+          "url": "https://g1.globo.com/tecnologia/noticia/2025/05/02/os-golpes-virtuais-que-mais-fazem-os-brasileiros-perder-dinheiro.ghtml"
+        }
       ]
     },
     {
@@ -378,18 +517,27 @@
         "Preço muito abaixo do valor real do item.",
         "Só Pix ou boleto, sem cartão de crédito.",
         "Site recém-criado, sem CNPJ, endereço ou reclamações registradas.",
-        "Contagem regressiva e ‘últimas unidades’."
+        "Contagem regressiva e ‘últimas unidades’.",
+        "Oferta que chegou por spam, anúncio ou mensagem em rede social."
       ],
       "protecao": [
         "Compare o preço em lojas conhecidas: se está muito mais barato, desconfie.",
         "Pesquise o nome da loja e o CNPJ em sites de reclamação.",
         "Prefira cartão de crédito (virtual), que permite contestação.",
-        "Digite o endereço da loja em vez de clicar no anúncio."
+        "Digite o endereço da loja em vez de clicar no anúncio.",
+        "Um código de rastreio, sozinho, não prova que o produto foi enviado."
       ],
       "regra_de_ouro": "Preço bom demais para ser verdade normalmente é golpe.",
       "exemplo": "QUEIMA DE ESTOQUE: Air Fryer de R$ 699 por R$ 89,90 só hoje! Pagamento somente via Pix. Últimas unidades!",
       "fontes": [
-        {"nome": "IstoÉ Dinheiro / Febraban — falsa venda lidera ranking (nov/2025)", "url": "https://istoedinheiro.com.br/golpe-da-falsa-venda-lidera-ranking"}
+        {
+          "nome": "IstoÉ Dinheiro / Febraban — falsa venda lidera ranking (nov/2025)",
+          "url": "https://istoedinheiro.com.br/golpe-da-falsa-venda-lidera-ranking"
+        },
+        {
+          "nome": "TJSC — Conheça os principais golpes praticados na internet",
+          "url": "https://www.tjsc.jus.br/web/servidor/dicas-de-ti/-/asset_publisher/0rjJEBzj2Oes/content/conheca-os-principais-golpes-praticados-na-internet"
+        }
       ]
     },
     {
@@ -415,7 +563,12 @@
       ],
       "regra_de_ouro": "Para receber, você nunca precisa pagar nem informar o cartão.",
       "exemplo": "Quero seu produto! Já paguei pelo sistema de pagamento seguro, clique no link para liberar o valor na sua conta. Só precisa confirmar os dados do cartão.",
-      "fontes": []
+      "fontes": [
+        {
+          "nome": "TJSC — Conheça os principais golpes praticados na internet",
+          "url": "https://www.tjsc.jus.br/web/servidor/dicas-de-ti/-/asset_publisher/0rjJEBzj2Oes/content/conheca-os-principais-golpes-praticados-na-internet"
+        }
+      ]
     },
     {
       "id": "entrega-taxa",
@@ -516,8 +669,14 @@
       "regra_de_ouro": "Multa e CNH: consulte só no app ou site oficial.",
       "exemplo": "DETRAN: Sua CNH está em processo de suspensão por multa vencida. Evite a cassação regularizando hoje: https://cnh-regulariza.online",
       "fontes": [
-        {"nome": "Canaltech — golpe da CNH suspensa", "url": "https://canaltech.com.br/seguranca/golpe-da-cnh-suspensa-usa-sms-falso-alerta-detran-saiba-como-se-proteger/"},
-        {"nome": "Tribuna de Jundiaí — Associação Nacional dos Detrans alerta", "url": "https://tribunadejundiai.com.br/mais/brasil/detran-alerta-sobre-golpe/"}
+        {
+          "nome": "Canaltech — golpe da CNH suspensa",
+          "url": "https://canaltech.com.br/seguranca/golpe-da-cnh-suspensa-usa-sms-falso-alerta-detran-saiba-como-se-proteger/"
+        },
+        {
+          "nome": "Tribuna de Jundiaí — Associação Nacional dos Detrans alerta",
+          "url": "https://tribunadejundiai.com.br/mais/brasil/detran-alerta-sobre-golpe/"
+        }
       ]
     },
     {
@@ -544,7 +703,10 @@
       "regra_de_ouro": "Receita Federal não cobra imposto por SMS ou WhatsApp.",
       "exemplo": "RECEITA FEDERAL: Seu CPF apresenta irregularidade e será suspenso em 48h. Regularize pagando a guia: receita-regulariza.top",
       "fontes": [
-        {"nome": "Olhar Digital — novas regras do Pix e fake news (fev/2026)", "url": "https://olhardigital.com.br/2026/02/02/seguranca/golpe-no-pix-novas-regras-de-seguranca-sao-obrigatorias-a-partir-de-hoje/"}
+        {
+          "nome": "Olhar Digital — novas regras do Pix e fake news (fev/2026)",
+          "url": "https://olhardigital.com.br/2026/02/02/seguranca/golpe-no-pix-novas-regras-de-seguranca-sao-obrigatorias-a-partir-de-hoje/"
+        }
       ]
     },
     {
@@ -595,7 +757,12 @@
       ],
       "regra_de_ouro": "O Banco Central não manda mensagem sobre dinheiro esquecido nem cobra para devolver.",
       "exemplo": "Você possui R$ 2.347,18 em valores a receber no Banco Central. Resgate até hoje: bcb-valores.click",
-      "fontes": []
+      "fontes": [
+        {
+          "nome": "TJSC — Conheça os principais golpes praticados na internet",
+          "url": "https://www.tjsc.jus.br/web/servidor/dicas-de-ti/-/asset_publisher/0rjJEBzj2Oes/content/conheca-os-principais-golpes-praticados-na-internet"
+        }
+      ]
     },
     {
       "id": "golpe-tarefas",
@@ -622,8 +789,14 @@
       "regra_de_ouro": "Pagar para trabalhar não é emprego, é golpe.",
       "exemplo": "Olá! Sou recrutadora da loja e estamos selecionando pessoas para trabalhar de casa curtindo vídeos. Ganhe de R$ 300 a R$ 1.500 por dia!",
       "fontes": [
-        {"nome": "Serasa — golpe da renda extra", "url": "https://www.serasa.com.br/premium/blog/golpe-renda-extra/"},
-        {"nome": "Canaltech — falsa oferta de emprego com tarefas", "url": "https://canaltech.com.br/seguranca/golpe-com-falsa-oferta-de-emprego-promete-ganhos-ao-realizar-tarefas-simples/"}
+        {
+          "nome": "Serasa — golpe da renda extra",
+          "url": "https://www.serasa.com.br/premium/blog/golpe-renda-extra/"
+        },
+        {
+          "nome": "Canaltech — falsa oferta de emprego com tarefas",
+          "url": "https://canaltech.com.br/seguranca/golpe-com-falsa-oferta-de-emprego-promete-ganhos-ao-realizar-tarefas-simples/"
+        }
       ]
     },
     {
@@ -675,7 +848,12 @@
       ],
       "regra_de_ouro": "Lucro alto e garantido é a assinatura do golpe.",
       "exemplo": "Nosso robô de IA rende 3% ao dia com lucro garantido e sem risco! Invista a partir de R$ 200 e dobre seu dinheiro em 30 dias.",
-      "fontes": []
+      "fontes": [
+        {
+          "nome": "Sicredi — golpes mais comuns e como evitar",
+          "url": "https://www.sicredi.com.br/site/blog/seguranca/golpes-mais-comuns-conheca-dicas-evita/"
+        }
+      ]
     },
     {
       "id": "falso-advogado",
@@ -703,8 +881,14 @@
       "regra_de_ouro": "Número diferente pedindo dinheiro para liberar ação? Ligue para o seu advogado.",
       "exemplo": "Dr. Ricardo aqui. Boa notícia: sua ação foi ganha e o alvará de R$ 38.000 já saiu. Para liberar hoje, é preciso pagar as custas de R$ 1.200 via Pix.",
       "fontes": [
-        {"nome": "OAB SP — golpe do falso advogado já soma milhares de denúncias", "url": "https://www.oabsp.org.br/noticia/26-02-06-1718-golpe-do-falso-advogado-ja-soma-4388-denuncias-e-acende-alerta-em-todo-o-pais"},
-        {"nome": "Migalhas — OAB/RJ reforça campanha (jun/2026)", "url": "https://www.migalhas.com.br/quentes/458009/oab-rj-reforca-campanha-contra-o-golpe-do-falso-advogado"}
+        {
+          "nome": "OAB SP — golpe do falso advogado já soma milhares de denúncias",
+          "url": "https://www.oabsp.org.br/noticia/26-02-06-1718-golpe-do-falso-advogado-ja-soma-4388-denuncias-e-acende-alerta-em-todo-o-pais"
+        },
+        {
+          "nome": "Migalhas — OAB/RJ reforça campanha (jun/2026)",
+          "url": "https://www.migalhas.com.br/quentes/458009/oab-rj-reforca-campanha-contra-o-golpe-do-falso-advogado"
+        }
       ]
     },
     {
@@ -756,7 +940,10 @@
       "regra_de_ouro": "Voz conhecida não é prova. Confirme por outro canal.",
       "exemplo": "(áudio) Pai, sou eu! Meu celular quebrou, tô usando esse emprestado. Bati o carro e preciso pagar o guincho agora, faz um Pix pra essa chave?",
       "fontes": [
-        {"nome": "WeLiveSecurity (ESET) — palavra de segurança contra golpes com IA", "url": "https://www.welivesecurity.com/pt/seguranca-digital/palavra-de-seguranca-como-se-proteger-de-golpes-com-ia/"}
+        {
+          "nome": "WeLiveSecurity (ESET) — palavra de segurança contra golpes com IA",
+          "url": "https://www.welivesecurity.com/pt/seguranca-digital/palavra-de-seguranca-como-se-proteger-de-golpes-com-ia/"
+        }
       ]
     },
     {
@@ -783,7 +970,10 @@
       "regra_de_ouro": "Famoso no anúncio não é garantia de nada.",
       "exemplo": "(vídeo) ‘Eu mesmo uso esse método e ganho R$ 5 mil por semana. Clique e garanta sua vaga antes que o governo proíba!’",
       "fontes": [
-        {"nome": "Correio Braziliense — deepfakes em golpes (out/2026)", "url": "https://www.correiobraziliense.com.br/cbradar/golpes-com-deepfake-e-voz-clonada/"}
+        {
+          "nome": "Correio Braziliense — deepfakes em golpes (out/2026)",
+          "url": "https://www.correiobraziliense.com.br/cbradar/golpes-com-deepfake-e-voz-clonada/"
+        }
       ]
     },
     {
@@ -809,7 +999,12 @@
       ],
       "regra_de_ouro": "Em emergência que pede dinheiro, desligue e confirme com a pessoa.",
       "exemplo": "Estamos com seu filho. Se desligar ou avisar alguém ele morre. Faça um Pix de R$ 5 mil agora.",
-      "fontes": []
+      "fontes": [
+        {
+          "nome": "Sicredi — golpes mais comuns e como evitar",
+          "url": "https://www.sicredi.com.br/site/blog/seguranca/golpes-mais-comuns-conheca-dicas-evita/"
+        }
+      ]
     },
     {
       "id": "golpe-do-amor",
@@ -835,6 +1030,182 @@
       "regra_de_ouro": "Quem ama de verdade não pede Pix para liberar presente.",
       "exemplo": "Meu amor, o presente que te mandei ficou preso na alfândega. Preciso que você pague a taxa de liberação de R$ 2.300 para recebê-lo.",
       "fontes": []
+    },
+    {
+      "id": "bug-do-pix",
+      "titulo": "Falso ‘bug do Pix’ (Pix que volta em dobro)",
+      "categoria": "pix",
+      "risco": "alto",
+      "resumo": "Vídeos e mensagens nas redes sociais dizem que uma falha no sistema devolve em dobro (ou dá prêmio) a quem faz Pix para certas chaves. A chave é do golpista, e o dinheiro não volta.",
+      "como_funciona": [
+        "Um vídeo ‘revela’ um erro secreto do Pix ou de um banco.",
+        "Mostra prints de pessoas que teriam recebido o dobro.",
+        "Pede para você mandar um Pix para uma chave específica ‘antes que corrijam’."
+      ],
+      "sinais": [
+        "Promessa de dinheiro fácil divulgada em rede social.",
+        "‘Falha’, ‘bug’ ou ‘brecha’ do Pix ou do banco.",
+        "Pressa: ‘corram antes que arrumem’."
+      ],
+      "protecao": [
+        "Não existe bug que devolva Pix em dobro: o sistema do Banco Central não tem essa falha.",
+        "Desconfie de ganho rápido anunciado por fontes não oficiais.",
+        "Denuncie o vídeo na rede social."
+      ],
+      "regra_de_ouro": "Pix não volta em dobro. Quem promete isso fica com o seu dinheiro.",
+      "exemplo": "Descobriram um bug do Pix! Manda qualquer valor pra essa chave que o sistema devolve em dobro em 5 minutos. Corre antes que arrumem!",
+      "fontes": [
+        {
+          "nome": "TIC/UFRJ — Pix: 6 golpes",
+          "url": "https://seguranca.tic.ufrj.br/noticias/pix-6-golpes/"
+        }
+      ]
+    },
+    {
+      "id": "falso-suporte-whatsapp",
+      "titulo": "Falso suporte do WhatsApp (derruba sua verificação em duas etapas)",
+      "categoria": "whatsapp",
+      "risco": "alto",
+      "resumo": "Depois de conseguir seu código de SMS, o golpista se apresenta como ‘suporte do WhatsApp’, fala em atividade suspeita e manda um link para ‘redefinir’ a verificação em duas etapas — na verdade, desativando a proteção da sua conta.",
+      "como_funciona": [
+        "Chega mensagem do ‘Suporte WhatsApp’ ou ‘Equipe de Segurança’.",
+        "Diz que sua conta teve acesso suspeito e será banida.",
+        "Envia link para ‘recadastrar’ a segurança, que desliga a verificação em duas etapas."
+      ],
+      "sinais": [
+        "Contato de ‘suporte’ que você não procurou.",
+        "Pressão para recadastrar ou redefinir a segurança da conta.",
+        "Link para mexer no PIN do WhatsApp."
+      ],
+      "protecao": [
+        "O WhatsApp não manda mensagem pedindo para redefinir sua segurança.",
+        "Altere configurações de segurança só dentro do próprio aplicativo.",
+        "Nunca passe códigos nem PIN."
+      ],
+      "regra_de_ouro": "Segurança do WhatsApp se mexe só dentro do app — nunca por link.",
+      "exemplo": "Suporte WhatsApp: detectamos atividade suspeita na sua conta. Para não ser banido, redefina sua verificação em duas etapas neste link agora.",
+      "fontes": [
+        {
+          "nome": "TIC/UFRJ — Pix: 6 golpes",
+          "url": "https://seguranca.tic.ufrj.br/noticias/pix-6-golpes/"
+        }
+      ]
+    },
+    {
+      "id": "confirmacao-de-dados",
+      "titulo": "Golpe da ‘confirmação de dados’",
+      "categoria": "banco",
+      "risco": "alto",
+      "resumo": "Alguém liga ou manda mensagem dizendo ser de uma empresa com quem você tem vínculo e pede para ‘confirmar’ CPF, nome da mãe, data de nascimento, endereço, senha ou token. Com isso, abre contas e pede empréstimos no seu nome.",
+      "como_funciona": [
+        "Contato que você não pediu, de suposto prestador de serviço do banco, operadora ou loja.",
+        "Fala em ‘atualização cadastral’ obrigatória.",
+        "Pede seus dados pessoais e, no fim, senha ou token."
+      ],
+      "sinais": [
+        "Contato não solicitado pedindo dados pessoais.",
+        "Pedido de senha ou token ‘para atualizar o cadastro’.",
+        "Já sabe parte dos seus dados, para parecer confiável."
+      ],
+      "protecao": [
+        "Atualização cadastral nunca pede senha, token ou código.",
+        "Se você não iniciou o contato, não confirme dados: desligue e procure a empresa pelo canal oficial.",
+        "Não guarde senhas e dados sigilosos no bloco de notas do celular."
+      ],
+      "regra_de_ouro": "Quem ligou para você não precisa ‘confirmar’ seus dados.",
+      "exemplo": "Olá, falo do setor de cadastro do seu banco. Para concluir sua atualização cadastral, confirme seu CPF, o nome da sua mãe, sua data de nascimento e o token que vai aparecer.",
+      "fontes": [
+        {
+          "nome": "Sicredi — golpes mais comuns e como evitar",
+          "url": "https://www.sicredi.com.br/site/blog/seguranca/golpes-mais-comuns-conheca-dicas-evita/"
+        }
+      ]
+    },
+    {
+      "id": "furto-identidade",
+      "titulo": "Furto de identidade",
+      "categoria": "banco",
+      "risco": "medio",
+      "resumo": "Com seus dados, documentos ou selfie, o golpista se passa por você para abrir contas, pegar empréstimos, fazer compras ou aplicar golpes em seu nome — causando perda de dinheiro, de crédito e de reputação.",
+      "como_funciona": [
+        "Os dados vêm de vazamentos, golpes de ‘confirmação de dados’ ou documentos perdidos.",
+        "O criminoso abre contas, faz cadastros e pede crédito como se fosse você.",
+        "Você descobre por cobranças, negativação ou contatos estranhando mensagens."
+      ],
+      "sinais": [
+        "Cobranças ou faturas de serviços que você não contratou.",
+        "Avisos de cadastro ou login que você não fez.",
+        "Nome negativado sem motivo."
+      ],
+      "protecao": [
+        "Proteja seus dados e o acesso às suas contas (senhas diferentes e verificação em duas etapas).",
+        "Consulte o Registrato do Banco Central para ver contas e empréstimos no seu CPF.",
+        "Se perder documentos, registre boletim de ocorrência."
+      ],
+      "regra_de_ouro": "Seus dados valem dinheiro: compartilhe só o necessário e só em canais oficiais.",
+      "exemplo": "Seu cadastro foi aprovado! Sua nova conta digital já está ativa e o empréstimo de R$ 8.000 foi creditado.",
+      "fontes": [
+        {
+          "nome": "TJSC — Conheça os principais golpes praticados na internet",
+          "url": "https://www.tjsc.jus.br/web/servidor/dicas-de-ti/-/asset_publisher/0rjJEBzj2Oes/content/conheca-os-principais-golpes-praticados-na-internet"
+        }
+      ]
+    },
+    {
+      "id": "boato-corrente",
+      "titulo": "Boatos, correntes e falsos alertas",
+      "categoria": "whatsapp",
+      "risco": "medio",
+      "resumo": "Mensagens alarmantes atribuídas a empresas, órgãos do governo ou conhecidos espalham desinformação, levam a links com vírus ou escondem correntes e pirâmides.",
+      "como_funciona": [
+        "A mensagem assusta (‘atenção, repasse urgente!’) ou promete benefício.",
+        "Cita um órgão ou empresa conhecida para parecer oficial.",
+        "Pede para repassar a todos os contatos ou clicar em um link."
+      ],
+      "sinais": [
+        "Conteúdo alarmante, sem data, fonte ou com informações sem sentido.",
+        "Pedido para repassar a vários contatos.",
+        "Correntes e esquemas de ‘ganhe indicando’."
+      ],
+      "protecao": [
+        "Antes de repassar, verifique a origem e a veracidade, mesmo que tenha vindo de alguém conhecido.",
+        "Procure a informação no site oficial do órgão ou empresa citada.",
+        "Não clique em links de correntes."
+      ],
+      "regra_de_ouro": "Na dúvida, não repasse.",
+      "exemplo": "URGENTE!! A partir de amanhã o governo vai cobrar taxa de todo Pix. Repasse para todos os seus contatos e cadastre seu CPF neste link para ficar isento!",
+      "fontes": [
+        {
+          "nome": "TJSC — Conheça os principais golpes praticados na internet",
+          "url": "https://www.tjsc.jus.br/web/servidor/dicas-de-ti/-/asset_publisher/0rjJEBzj2Oes/content/conheca-os-principais-golpes-praticados-na-internet"
+        }
+      ]
+    }
+  ],
+  "estatisticas": [
+    {
+      "numero": "24%",
+      "texto": "dos brasileiros perderam dinheiro com golpes digitais em 12 meses (DataSenado/Nexus, 21.808 entrevistados).",
+      "fonte": "Canaltech",
+      "url": "https://canaltech.com.br/seguranca/24-dos-brasileiros-sofreram-golpes-digitais-nos-ultimos-12-meses-diz-pesquisa/"
+    },
+    {
+      "numero": "1 em 3",
+      "texto": "golpes virais analisados exigia pagamento exclusivamente via Pix (Agência Lupa, maio/2024 a abril/2026).",
+      "fonte": "Correio",
+      "url": "https://www.correio24horas.com.br/brasil/se-envolve-pix-e-dinheiro-facil-desconfie-estudo-revela-formula-dos-golpes-mais-comuns-do-brasil-0626"
+    },
+    {
+      "numero": "~65%",
+      "texto": "dos golpes analisados entre maio/2025 e abril/2026 passavam pelo WhatsApp (Agência Lupa).",
+      "fonte": "Correio",
+      "url": "https://www.correio24horas.com.br/brasil/se-envolve-pix-e-dinheiro-facil-desconfie-estudo-revela-formula-dos-golpes-mais-comuns-do-brasil-0626"
+    },
+    {
+      "numero": "24 mi",
+      "texto": "de brasileiros foram vítimas de golpes com Pix ou boleto falso (Datafolha/FBSP, 2025).",
+      "fonte": "Fast Company Brasil",
+      "url": "https://fastcompanybrasil.com/money/golpes-com-pix-e-boletos-falsos-atingem-24-milhoes-no-brasil/"
     }
   ]
 }

@@ -127,3 +127,24 @@ def test_api(cliente):
     assert resp.get_json()["veredito"] == "golpe"
     assert cliente.post("/api/verificar", json={}).status_code == 400
     assert len(cliente.get("/api/golpes").get_json()) == len(base.golpes())
+
+
+# ------------------------------------------- golpes das fontes TJSC/UFRJ/Sicredi
+@pytest.mark.parametrize("texto", [
+    "Descobriram um bug do Pix! Manda qualquer valor pra essa chave que volta em dobro.",
+    "Suporte WhatsApp: redefina sua verificação em duas etapas neste link para não ser banido.",
+    "Funcionário do banco ligou oferecendo cadastrar minha chave Pix e pediu um Pix de teste",
+    "Falo do setor de cadastro do seu banco. Confirme seu CPF, o nome da sua mãe e o token que vai aparecer.",
+])
+def test_golpes_novos(texto):
+    assert analisador.analisar(texto).veredito == "golpe"
+
+
+def test_corrente_com_link_e_suspeita():
+    texto = "URGENTE!! Repasse para todos os seus contatos e cadastre seu CPF neste link para ficar isento!"
+    assert analisador.analisar(texto).veredito in ("suspeito", "golpe")
+
+
+def test_estatisticas_tem_fonte():
+    for e in base.carregar_catalogo()["estatisticas"]:
+        assert e["url"].startswith("https://")

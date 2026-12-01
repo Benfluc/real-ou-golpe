@@ -132,6 +132,14 @@
       <p style="margin-bottom:0"><a href="{{ url_for('dicas') }}">Ver todas as dicas →</a></p>
     </div>
     <div class="card">
+      <h3>📊 Por que isso importa</h3>
+      <ul class="noticias">
+        {% for e in estatisticas %}
+        <li><strong style="font-size:1.4rem" class="degrade">{{ e.numero }}</strong> <span class="pequeno">{{ e.texto }}</span><br><small><a href="{{ e.url }}" target="_blank" rel="noopener">{{ e.fonte }}</a></small></li>
+        {% endfor %}
+      </ul>
+    </div>
+    <div class="card">
       <h3>📰 Alertas recentes</h3>
       <ul class="noticias" id="alertas"><li class="suave pequeno">Carregando notícias…</li></ul>
       <p style="margin-bottom:0"><a href="{{ url_for('pagina_alertas') }}">Mais alertas →</a></p>

@@ -8,9 +8,9 @@ Ela reúne os principais golpes do Brasil em um só lugar e analisa mensagens su
 | Página | O que faz |
 |---|---|
 | **Verificar** (`/`) | A pessoa cola a mensagem (ou descreve a ligação) e recebe o veredito **É GOLPE / MUITO SUSPEITO / ATENÇÃO / NENHUM SINAL CONHECIDO**, um nível de risco de 0 a 100, os trechos destacados, a explicação de cada sinal, o que fazer e os golpes parecidos. |
-| **Golpes** (`/golpes`) | Catálogo com 31 golpes em 9 categorias, com busca e filtro. Cada golpe traz: como funciona, sinais de alerta, como se proteger, regra de ouro, exemplo de mensagem e fontes. |
+| **Golpes** (`/golpes`) | Catálogo com 36 golpes em 9 categorias, com busca e filtro. Cada golpe traz: como funciona, sinais de alerta, como se proteger, regra de ouro, exemplo de mensagem e fontes. |
 | **Dicas** (`/dicas`) | Regras de ouro, dicas por situação (WhatsApp e família, bancos, links, compras, proteção da conta, idosos) e o passo a passo de “caí num golpe”. |
-| **Quiz** (`/quiz`) | Jogo “Real ou Golpe?” com 16 situações, incluindo situações legítimas, para treinar a diferença. |
+| **Quiz** (`/quiz`) | Jogo “Real ou Golpe?” com 20 situações, incluindo situações legítimas, para treinar a diferença. |
 | **Alertas** (`/alertas`) | Notícias dos últimos 30 dias sobre golpes, buscadas automaticamente no Google Notícias (RSS, sem chave de API, cache de 1 h). |
 | **API** | `POST /api/verificar`, `GET /api/golpes?q=&categoria=`, `GET /api/quiz`, `GET /api/alertas`. |
 

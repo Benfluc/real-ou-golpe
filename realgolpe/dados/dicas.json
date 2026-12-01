@@ -14,12 +14,30 @@
       "titulo": "WhatsApp: mensagem do filho, irmão ou amigo",
       "icone": "👨‍👩‍👧",
       "dicas": [
-        {"titulo": "Não confie só na foto", "texto": "Foto de perfil se copia em segundos das redes sociais. Ela não prova quem está do outro lado."},
-        {"titulo": "Veja se o contato está salvo e se há histórico", "texto": "Conversa nova, sem mensagens antigas e de um número que não está na sua agenda, é motivo para desconfiar."},
-        {"titulo": "Ligue para a pessoa", "texto": "Na dúvida, telefone para o número antigo dela — principalmente se estiver pedindo Pix ou para pagar boleto. Chamada de vídeo também ajuda."},
-        {"titulo": "Pergunte algo que só ela saberia", "texto": "O nome do cachorro da infância, onde foi o último almoço de família. Golpista desconversa."},
-        {"titulo": "Combine uma palavra-código", "texto": "Uma palavra secreta da família para emergências protege também contra voz clonada por IA."},
-        {"titulo": "Olhe o nome do recebedor", "texto": "Se o Pix for para um nome diferente do da pessoa que pediu, pare."}
+        {
+          "titulo": "Não confie só na foto",
+          "texto": "Foto de perfil se copia em segundos das redes sociais. Ela não prova quem está do outro lado."
+        },
+        {
+          "titulo": "Veja se o contato está salvo e se há histórico",
+          "texto": "Conversa nova, sem mensagens antigas e de um número que não está na sua agenda, é motivo para desconfiar."
+        },
+        {
+          "titulo": "Ligue para a pessoa",
+          "texto": "Na dúvida, telefone para o número antigo dela — principalmente se estiver pedindo Pix ou para pagar boleto. Chamada de vídeo também ajuda."
+        },
+        {
+          "titulo": "Pergunte algo que só ela saberia",
+          "texto": "O nome do cachorro da infância, onde foi o último almoço de família. Golpista desconversa."
+        },
+        {
+          "titulo": "Combine uma palavra-código",
+          "texto": "Uma palavra secreta da família para emergências protege também contra voz clonada por IA."
+        },
+        {
+          "titulo": "Olhe o nome do recebedor",
+          "texto": "Se o Pix for para um nome diferente do da pessoa que pediu, pare."
+        }
       ]
     },
     {
@@ -27,10 +45,26 @@
       "titulo": "Ligações e mensagens do ‘banco’",
       "icone": "📞",
       "dicas": [
-        {"titulo": "Desligue e ligue você", "texto": "Use o número do verso do cartão ou o app oficial. Se possível, ligue de outro telefone — golpistas conseguem manter a linha aberta."},
-        {"titulo": "Número na tela não prova nada", "texto": "Criminosos mascaram a ligação para parecer que vem do banco ou da agência."},
-        {"titulo": "Nunca digite senha durante ligação", "texto": "Nenhum atendente precisa que você digite a senha no teclado do telefone."},
-        {"titulo": "Não existe ‘conta segura’", "texto": "Banco não pede para transferir seu dinheiro para outra conta ‘protegida’, nem faz ‘Pix de teste’."}
+        {
+          "titulo": "Desligue e ligue você",
+          "texto": "Use o número do verso do cartão ou o app oficial. Se possível, ligue de outro telefone — golpistas conseguem manter a linha aberta."
+        },
+        {
+          "titulo": "Número na tela não prova nada",
+          "texto": "Criminosos mascaram a ligação para parecer que vem do banco ou da agência."
+        },
+        {
+          "titulo": "Nunca digite senha durante ligação",
+          "texto": "Nenhum atendente precisa que você digite a senha no teclado do telefone."
+        },
+        {
+          "titulo": "Não existe ‘conta segura’",
+          "texto": "Banco não pede para transferir seu dinheiro para outra conta ‘protegida’, nem faz ‘Pix de teste’."
+        },
+        {
+          "titulo": "Ninguém liga para ‘ajudar’ com o Pix",
+          "texto": "Chave Pix se cadastra no app, por você. Banco não faz ‘teste de Pix’ nem pede dados por telefone."
+        }
       ]
     },
     {
@@ -38,10 +72,26 @@
       "titulo": "Links, SMS e e-mails",
       "icone": "🔗",
       "dicas": [
-        {"titulo": "Desconfie de links encurtados", "texto": "bit.ly, encurtadores e endereços estranhos escondem o destino real."},
-        {"titulo": "Leia o endereço com calma", "texto": "‘itau-seguranca-app.com’ não é o Itaú. O nome oficial vem logo antes do .com.br ou .gov.br."},
-        {"titulo": "Digite você mesmo", "texto": "Para ver multas, rastrear encomendas ou checar o banco, abra o app oficial ou digite o endereço no navegador."},
-        {"titulo": "Órgão público não cobra por SMS", "texto": "Detran, Receita e INSS não mandam link de pagamento por SMS ou WhatsApp."}
+        {
+          "titulo": "Desconfie de links encurtados",
+          "texto": "bit.ly, encurtadores e endereços estranhos escondem o destino real."
+        },
+        {
+          "titulo": "Leia o endereço com calma",
+          "texto": "‘itau-seguranca-app.com’ não é o Itaú. O nome oficial vem logo antes do .com.br ou .gov.br."
+        },
+        {
+          "titulo": "Digite você mesmo",
+          "texto": "Para ver multas, rastrear encomendas ou checar o banco, abra o app oficial ou digite o endereço no navegador."
+        },
+        {
+          "titulo": "Órgão público não cobra por SMS",
+          "texto": "Detran, Receita e INSS não mandam link de pagamento por SMS ou WhatsApp."
+        },
+        {
+          "titulo": "Mensagem alarmante? Não repasse",
+          "texto": "Verifique a origem antes de compartilhar, mesmo que tenha vindo de alguém conhecido."
+        }
       ]
     },
     {
@@ -49,10 +99,26 @@
       "titulo": "Compras online",
       "icone": "🛍️",
       "dicas": [
-        {"titulo": "Compare o preço", "texto": "Se está muito abaixo de lojas conhecidas, desconfie."},
-        {"titulo": "Pesquise a loja", "texto": "Procure CNPJ, endereço e reclamações antes de comprar."},
-        {"titulo": "Prefira cartão virtual", "texto": "Cartão de crédito permite contestação; Pix e boleto são difíceis de recuperar."},
-        {"titulo": "Vendeu algo? Confira o extrato", "texto": "Comprovante não é dinheiro. Só entregue quando o valor aparecer na sua conta."}
+        {
+          "titulo": "Compare o preço",
+          "texto": "Se está muito abaixo de lojas conhecidas, desconfie."
+        },
+        {
+          "titulo": "Pesquise a loja",
+          "texto": "Procure CNPJ, endereço e reclamações antes de comprar."
+        },
+        {
+          "titulo": "Prefira cartão virtual",
+          "texto": "Cartão de crédito permite contestação; Pix e boleto são difíceis de recuperar."
+        },
+        {
+          "titulo": "Vendeu algo? Confira o extrato",
+          "texto": "Comprovante não é dinheiro. Só entregue quando o valor aparecer na sua conta."
+        },
+        {
+          "titulo": "Doações: só QR Code oficial",
+          "texto": "Em lives beneficentes, use apenas a chave ou o QR Code divulgados no canal oficial da causa e confira o nome de quem vai receber."
+        }
       ]
     },
     {
@@ -60,11 +126,34 @@
       "titulo": "Deixe suas contas mais difíceis de invadir",
       "icone": "🛡️",
       "dicas": [
-        {"titulo": "Confirmação em duas etapas no WhatsApp", "texto": "Configurações > Conta > Confirmação em duas etapas. Crie um PIN que só você sabe."},
-        {"titulo": "Ajuste o limite do Pix", "texto": "Reduza o limite noturno e para novos contatos no app do banco."},
-        {"titulo": "Ative alertas de transação", "texto": "Notificações em tempo real ajudam a perceber movimentações estranhas."},
-        {"titulo": "Cuidado com o que expõe", "texto": "Áudios, vídeos e dados pessoais públicos alimentam golpes com IA e falsos parentes."},
-        {"titulo": "Só instale apps da loja oficial", "texto": "Nunca instale aplicativo a pedido de quem ligou."}
+        {
+          "titulo": "Confirmação em duas etapas no WhatsApp",
+          "texto": "Configurações > Conta > Confirmação em duas etapas. Crie um PIN que só você sabe."
+        },
+        {
+          "titulo": "Ajuste o limite do Pix",
+          "texto": "Reduza o limite noturno e para novos contatos no app do banco."
+        },
+        {
+          "titulo": "Ative alertas de transação",
+          "texto": "Notificações em tempo real ajudam a perceber movimentações estranhas."
+        },
+        {
+          "titulo": "Cuidado com o que expõe",
+          "texto": "Áudios, vídeos e dados pessoais públicos alimentam golpes com IA e falsos parentes."
+        },
+        {
+          "titulo": "Só instale apps da loja oficial",
+          "texto": "Nunca instale aplicativo a pedido de quem ligou."
+        },
+        {
+          "titulo": "Nada de senha no bloco de notas",
+          "texto": "Não guarde senhas, tokens ou dados do cartão em notas, fotos ou conversas do celular."
+        },
+        {
+          "titulo": "Segurança do WhatsApp só pelo app",
+          "texto": "Ninguém do ‘suporte’ manda link para redefinir sua verificação em duas etapas."
+        }
       ]
     },
     {
@@ -72,18 +161,45 @@
       "titulo": "Para quem cuida de pais e avós",
       "icone": "🧓",
       "dicas": [
-        {"titulo": "Converse sobre golpes com frequência", "texto": "Mostre exemplos reais. Famílias que conversam sobre o assunto caem menos."},
-        {"titulo": "Crie a regra do ‘liga primeiro’", "texto": "Combine que qualquer pedido de dinheiro ou dados será confirmado com você antes."},
-        {"titulo": "Deixe os números certos à mão", "texto": "Anote o telefone oficial do banco, do INSS (135) e dos filhos num papel perto do telefone."}
+        {
+          "titulo": "Converse sobre golpes com frequência",
+          "texto": "Mostre exemplos reais. Famílias que conversam sobre o assunto caem menos."
+        },
+        {
+          "titulo": "Crie a regra do ‘liga primeiro’",
+          "texto": "Combine que qualquer pedido de dinheiro ou dados será confirmado com você antes."
+        },
+        {
+          "titulo": "Deixe os números certos à mão",
+          "texto": "Anote o telefone oficial do banco, do INSS (135) e dos filhos num papel perto do telefone."
+        }
       ]
     }
   ],
   "cai_no_golpe": [
-    {"titulo": "Avise o banco imediatamente", "texto": "Ligue pelo número oficial, peça o bloqueio de cartões, senhas e do app e informe o golpe."},
-    {"titulo": "Peça o MED se foi Pix", "texto": "Solicite ao seu banco o Mecanismo Especial de Devolução (MED) do Pix o quanto antes — quanto mais rápido, maior a chance de recuperar."},
-    {"titulo": "Registre boletim de ocorrência", "texto": "Na delegacia ou pela delegacia online do seu estado. Guarde prints, comprovantes e números."},
-    {"titulo": "Recupere suas contas", "texto": "Troque senhas, reinstale o WhatsApp com seu número e avise seus contatos que sua conta foi clonada."},
-    {"titulo": "Denuncie", "texto": "Denuncie o perfil ou número na plataforma. Golpe do falso advogado também pode ser denunciado na OAB do seu estado."},
-    {"titulo": "Vigie seu CPF", "texto": "Consulte o Registrato do Banco Central para ver contas e empréstimos abertos no seu nome."}
+    {
+      "titulo": "Avise o banco imediatamente",
+      "texto": "Ligue pelo número oficial, peça o bloqueio de cartões, senhas e do app e informe o golpe."
+    },
+    {
+      "titulo": "Peça o MED se foi Pix",
+      "texto": "Solicite ao seu banco o Mecanismo Especial de Devolução (MED) do Pix o quanto antes — quanto mais rápido, maior a chance de recuperar."
+    },
+    {
+      "titulo": "Registre boletim de ocorrência",
+      "texto": "Na delegacia ou pela delegacia online do seu estado. Guarde prints, comprovantes e números."
+    },
+    {
+      "titulo": "Recupere suas contas",
+      "texto": "Troque senhas, reinstale o WhatsApp com seu número e avise seus contatos que sua conta foi clonada."
+    },
+    {
+      "titulo": "Denuncie",
+      "texto": "Denuncie o perfil ou número na plataforma. Golpe do falso advogado também pode ser denunciado na OAB do seu estado."
+    },
+    {
+      "titulo": "Vigie seu CPF",
+      "texto": "Consulte o Registrato do Banco Central para ver contas e empréstimos abertos no seu nome."
+    }
   ]
 }

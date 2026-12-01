@@ -42,6 +42,7 @@ def criar_app() -> Flask:
             resultado=resultado,
             exemplos=exemplos,
             regras=base.carregar_dicas()["regras_de_ouro"],
+            estatisticas=base.carregar_catalogo().get("estatisticas", []),
             limite=analisador.LIMITE_CARACTERES,
         )
 
