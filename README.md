@@ -62,6 +62,12 @@ Para criar uma regra nova, acrescente um `Sinal(...)` em `SINAIS` ou um `Combo(.
 
 Variáveis de ambiente: `PORT` (padrão 5000), `FLASK_DEBUG=1`, `REAL_OU_GOLPE_OFFLINE=1` (desliga a busca de notícias).
 
+## Publicar na Vercel
+
+1. Importe o repositório na Vercel (o framework **Flask** é detectado pelo `app.py` com a variável `app`).
+2. Os arquivos estáticos ficam em `public/` porque a Vercel os entrega pela CDN — não pela pasta `static` do Flask.
+3. Para o site ser público, em **Settings → Deployment Protection** deixe **Vercel Authentication** desativada (ou restrita a *Preview*) e compartilhe o endereço de **produção** (`nome-do-projeto.vercel.app`), não o endereço de um deploy específico.
+
 ## Estrutura
 
 ```
@@ -75,7 +81,7 @@ real-ou-golpe/
 │   ├── cli.py             # versão de terminal
 │   └── dados/             # golpes.json, dicas.json, quiz.json
 ├── templates/             # páginas (Jinja2)
-├── static/style.css
+├── public/static/style.css  # CSS (servido pela CDN na Vercel)
 └── tests/
 ```
 

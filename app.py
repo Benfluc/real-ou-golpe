@@ -16,7 +16,9 @@ from realgolpe import alertas, analisador, base
 
 
 def criar_app() -> Flask:
-    app = Flask(__name__)
+    # Os arquivos estáticos ficam em public/: na Vercel eles são servidos direto
+    # pela CDN (em /static/...); localmente, o próprio Flask os entrega.
+    app = Flask(__name__, static_folder="public/static", static_url_path="/static")
     app.config["JSON_AS_ASCII"] = False
     app.json.ensure_ascii = False
 
