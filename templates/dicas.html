@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block titulo %}Dicas para não cair em golpes — Real ou Golpe?{% endblock %}
+{% block conteudo %}
+<section class="hero">
+  <h1>Dicas simples que <span class="degrade">evitam a maioria dos golpes</span></h1>
+  <p>Hábitos de poucos segundos que fazem toda a diferença. Compartilhe com sua família.</p>
+</section>
+
+<div class="card" style="margin-bottom:1.2rem">
+  <h2>🛡️ Regras de ouro</h2>
+  <ul class="regras">{% for r in dicas.regras_de_ouro %}<li>{{ r }}</li>{% endfor %}</ul>
+</div>
+
+<div class="grade grade-cards" style="grid-template-columns: repeat(auto-fill, minmax(330px, 1fr))">
+  {% for s in dicas.secoes %}
+  <section class="card" id="{{ s.id }}">
+    <h2>{{ s.icone }} {{ s.titulo }}</h2>
+    {% for d in s.dicas %}
+    <div class="dica"><strong>{{ d.titulo }}</strong><span class="suave">{{ d.texto }}</span></div>
+    {% endfor %}
+  </section>
+  {% endfor %}
+</div>
+
+<section class="card" style="margin-top:1.2rem" id="cai-no-golpe">
+  <h2>🆘 Caí em um golpe. E agora?</h2>
+  <p class="suave">Aja rápido — as primeiras horas fazem diferença.</p>
+  <ol class="passos-socorro">
+    {% for p in dicas.cai_no_golpe %}<li><strong>{{ p.titulo }}</strong><br><span class="suave">{{ p.texto }}</span></li>{% endfor %}
+  </ol>
+</section>
+{% endblock %}

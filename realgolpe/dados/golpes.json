@@ -1,0 +1,840 @@
+{
+  "atualizado_em": "2026-12-01",
+  "categorias": [
+    {"id": "banco", "nome": "Bancos e cartões", "icone": "🏦"},
+    {"id": "pix", "nome": "Pix e pagamentos", "icone": "💸"},
+    {"id": "whatsapp", "nome": "WhatsApp e redes sociais", "icone": "💬"},
+    {"id": "compras", "nome": "Compras e vendas online", "icone": "🛒"},
+    {"id": "governo", "nome": "Falsos órgãos públicos", "icone": "🏛️"},
+    {"id": "trabalho", "nome": "Emprego, renda e investimentos", "icone": "💼"},
+    {"id": "justica", "nome": "Justiça e advogados", "icone": "⚖️"},
+    {"id": "ia", "nome": "Inteligência artificial e deepfakes", "icone": "🤖"},
+    {"id": "pessoal", "nome": "Família, amor e emergências", "icone": "❤️"}
+  ],
+  "golpes": [
+    {
+      "id": "falsa-central",
+      "titulo": "Falsa central / falso gerente do banco",
+      "categoria": "banco",
+      "risco": "alto",
+      "resumo": "Alguém liga ou manda mensagem dizendo ser do seu banco, da central de segurança ou o seu gerente. O objetivo é arrancar senha, token, dados do cartão ou convencer você a fazer uma transferência.",
+      "como_funciona": [
+        "O golpista liga, muitas vezes com o número mascarado para parecer o do banco ou da agência.",
+        "Diz que houve um desconto indevido, um cartão clonado ou que é preciso fazer uma ‘atualização de segurança’.",
+        "Pede senha, token, código recebido por SMS ou pede para você fazer um Pix, pagamento ou ‘estorno’.",
+        "Com os dados em mãos, esvazia a conta ou faz compras no seu nome."
+      ],
+      "sinais": [
+        "Ligação que você não pediu, mesmo que o número pareça ser do banco.",
+        "Pedido de senha, token, código de SMS ou dados do cartão.",
+        "Pressão para resolver ‘agora’, senão a conta será bloqueada.",
+        "Pedido para transferir dinheiro para uma ‘conta segura’ ou fazer um ‘Pix de teste’."
+      ],
+      "protecao": [
+        "Desligue. Banco não liga pedindo senha, token, código ou transferência.",
+        "Ligue você mesmo para o número do verso do cartão ou use o app oficial — de preferência de outro telefone.",
+        "Nunca digite a senha no teclado do telefone durante uma ligação."
+      ],
+      "regra_de_ouro": "Banco nunca pede senha, token, código ou transferência para ‘proteger’ sua conta.",
+      "exemplo": "Boa tarde, aqui é da Central de Segurança do seu banco. Identificamos uma compra suspeita. Para cancelar, preciso que confirme sua senha e o token que vai chegar por SMS.",
+      "fontes": [
+        {"nome": "Agência Brasil / Febraban — golpe do falso gerente (mar/2026)", "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-03/febraban-alerta-sobre-golpe-do-falso-gerente"},
+        {"nome": "Fast Company Brasil — 10 golpes mais aplicados (Febraban)", "url": "https://fastcompanybrasil.com/money/10-golpes-mais-aplicados-contra-clientes-de-bancos/"}
+      ]
+    },
+    {
+      "id": "compra-nao-reconhecida",
+      "titulo": "Falsa compra alta no cartão",
+      "categoria": "banco",
+      "risco": "alto",
+      "resumo": "Chega um SMS, e-mail ou ligação avisando de uma compra alta que você não fez. Para ‘cancelar’, pedem que você ligue para um número da própria mensagem, clique num link ou informe dados do cartão.",
+      "como_funciona": [
+        "Você recebe um alerta assustador: ‘Compra aprovada de R$ 4.879,90’.",
+        "A mensagem traz um telefone ou link para ‘cancelar’ — que é dos golpistas.",
+        "Do outro lado, um falso atendente pede número do cartão, código de segurança, senha ou token.",
+        "Em algumas versões, ele avisa que vai mandar um motoboy buscar o cartão."
+      ],
+      "sinais": [
+        "O alerta traz o próprio telefone ou link para você resolver.",
+        "Pedem dados do cartão, CVV, senha ou token para ‘cancelar’.",
+        "Urgência: ‘se não cancelar em 30 minutos, o valor será cobrado’."
+      ],
+      "protecao": [
+        "Não use o telefone ou link da mensagem. Abra o app do banco e veja se a compra existe.",
+        "Se tiver dúvida, ligue para o número do verso do cartão.",
+        "Cancelamento de compra nunca exige senha nem código de segurança."
+      ],
+      "regra_de_ouro": "Para checar uma compra, use o app ou o número do verso do cartão — nunca o contato que veio na mensagem.",
+      "exemplo": "BANCO: Compra aprovada R$ 4.879,90 em MAGAZINE ONLINE. Não reconhece? Ligue agora 0800 591 2287 para cancelar.",
+      "fontes": [
+        {"nome": "Agência Brasil / Febraban — golpe do falso gerente (mar/2026)", "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-03/febraban-alerta-sobre-golpe-do-falso-gerente"}
+      ]
+    },
+    {
+      "id": "motoboy-cartao",
+      "titulo": "Golpe do motoboy (buscar o cartão em casa)",
+      "categoria": "banco",
+      "risco": "alto",
+      "resumo": "Depois de uma falsa ligação do banco, o golpista diz que vai mandar um motoboy, portador ou funcionário buscar seu cartão ‘clonado’ para perícia ou troca.",
+      "como_funciona": [
+        "Começa como falsa central: ‘seu cartão foi clonado’.",
+        "Pedem a senha e que você corte o cartão ao meio (sem estragar o chip).",
+        "Um motoboy passa para recolher o cartão. Com chip e senha, eles fazem compras e saques."
+      ],
+      "sinais": [
+        "Qualquer pessoa que vá à sua casa buscar cartão em nome do banco.",
+        "Pedido para cortar o cartão ‘sem danificar o chip’.",
+        "Pedido de senha por telefone."
+      ],
+      "protecao": [
+        "Banco nunca manda ninguém buscar cartão. Não entregue o cartão a ninguém.",
+        "Se o cartão estiver com problema, bloqueie pelo app e destrua você mesmo, cortando também o chip.",
+        "Avise familiares idosos: esse golpe mira muito quem mora sozinho."
+      ],
+      "regra_de_ouro": "Banco nunca manda motoboy, portador ou funcionário buscar cartão.",
+      "exemplo": "Senhor, seu cartão foi clonado. Corte ao meio sem danificar o chip e nosso portador vai até sua casa recolher hoje ainda para a perícia.",
+      "fontes": [
+        {"nome": "Fast Company Brasil — 10 golpes mais aplicados (Febraban)", "url": "https://fastcompanybrasil.com/money/10-golpes-mais-aplicados-contra-clientes-de-bancos/"}
+      ]
+    },
+    {
+      "id": "mao-fantasma",
+      "titulo": "Mão fantasma (acesso remoto ao celular)",
+      "categoria": "banco",
+      "risco": "alto",
+      "resumo": "O golpista convence você a instalar um aplicativo ‘de segurança’ ou de suporte. Na verdade é um programa de acesso remoto, que permite controlar seu celular e fazer Pix sem você ver.",
+      "como_funciona": [
+        "Contato de falso atendente do banco, operadora ou suporte técnico.",
+        "Pede para instalar um app (AnyDesk, TeamViewer, ‘módulo de segurança’, arquivo .apk).",
+        "Pede para abrir o app do banco e digitar a senha ‘para validar’.",
+        "Com o controle do aparelho, faz transferências — às vezes com a tela escurecida."
+      ],
+      "sinais": [
+        "Pedido para baixar aplicativo por link ou fora da loja oficial.",
+        "Pedido para compartilhar ou espelhar a tela.",
+        "Pedido para abrir o app do banco enquanto está na ligação."
+      ],
+      "protecao": [
+        "Nunca instale aplicativo a pedido de quem ligou ou mandou mensagem.",
+        "Banco não usa app de acesso remoto para ‘proteger’ sua conta.",
+        "Se instalou, desligue a internet, desinstale o app e avise o banco na hora."
+      ],
+      "regra_de_ouro": "Ninguém do banco pede para instalar aplicativo ou controlar seu celular.",
+      "exemplo": "Para concluir a atualização de segurança, baixe o aplicativo de proteção neste link e me informe o código de 9 dígitos que vai aparecer.",
+      "fontes": [
+        {"nome": "Idec — golpe do celular invadido", "url": "https://idec.org.br/dicas-e-direitos/golpe-do-celular-invadido-como-se-prevenir"}
+      ]
+    },
+    {
+      "id": "phishing-banco",
+      "titulo": "SMS ou e-mail com link para ‘atualizar’ cadastro, token ou chave Pix",
+      "categoria": "banco",
+      "risco": "alto",
+      "resumo": "Mensagem com aparência oficial diz que seu token expirou, seu cadastro está desatualizado ou sua chave Pix será bloqueada. O link leva a um site falso, idêntico ao do banco.",
+      "como_funciona": [
+        "Chega um SMS ou e-mail com logotipo e linguagem de banco.",
+        "O link usa um endereço parecido com o oficial (ex.: ‘banco-seguranca-app.com’).",
+        "No site falso você digita agência, conta, senha e dados do cartão — e eles vão direto para o criminoso."
+      ],
+      "sinais": [
+        "Link encurtado ou com endereço estranho.",
+        "Ameaça de bloqueio, prazo curto, ‘último aviso’.",
+        "Pede senha ou dados completos do cartão em um site."
+      ],
+      "protecao": [
+        "Não clique. Abra o app ou digite o endereço do banco você mesmo.",
+        "Desconfie de endereços com hifens, números ou terminações como .xyz, .top, .site.",
+        "Ative notificações de transações no app do banco."
+      ],
+      "regra_de_ouro": "Banco não manda link para você ‘atualizar’ senha, token ou cadastro.",
+      "exemplo": "Seu token de segurança expira hoje. Evite o bloqueio da conta atualizando em: https://bit.ly/atualiza-token-seguro",
+      "fontes": []
+    },
+    {
+      "id": "falso-emprestimo",
+      "titulo": "Falso empréstimo com taxa antecipada",
+      "categoria": "banco",
+      "risco": "alto",
+      "resumo": "Oferecem crédito fácil, até para negativados, mas exigem um pagamento antes de ‘liberar’ o dinheiro: taxa de cadastro, seguro, IOF, ‘depósito de garantia’.",
+      "como_funciona": [
+        "Anúncio ou mensagem oferece empréstimo aprovado na hora, sem consulta.",
+        "Você envia documentos e recebe um ‘contrato’ bonito.",
+        "Para liberar o valor, pedem uma taxa. Depois aparece outra. O empréstimo nunca chega."
+      ],
+      "sinais": [
+        "Pagamento antecipado para liberar crédito.",
+        "Crédito ‘garantido’ mesmo com nome sujo.",
+        "Uso indevido do nome da Febraban ou de bancos conhecidos."
+      ],
+      "protecao": [
+        "Empréstimo de verdade desconta tarifas do valor liberado — não pede depósito antes.",
+        "Confira se a empresa é autorizada pelo Banco Central.",
+        "A Febraban não oferece empréstimos nem cobra para liberar crédito."
+      ],
+      "regra_de_ouro": "Pediu dinheiro antes de liberar empréstimo? É golpe.",
+      "exemplo": "Parabéns! Seu crédito de R$ 15.000 foi aprovado mesmo com restrição. Para liberar, pague a taxa de seguro de R$ 389 via Pix.",
+      "fontes": [
+        {"nome": "Folha BV / Febraban — alerta sobre falso empréstimo", "url": "https://www.folhabv.com.br/?p=677161"}
+      ]
+    },
+    {
+      "id": "cartao-trocado",
+      "titulo": "Maquininha adulterada e cartão trocado",
+      "categoria": "banco",
+      "risco": "medio",
+      "resumo": "Golpe presencial: o vendedor usa uma maquininha com visor quebrado ou apagado para cobrar um valor maior, ou troca seu cartão por outro na hora de devolver.",
+      "como_funciona": [
+        "O visor da maquininha está ‘quebrado’ ou coberto, e você não vê o valor.",
+        "O vendedor digita R$ 1.500 em vez de R$ 15.",
+        "Ou ele observa sua senha e devolve um cartão diferente do seu."
+      ],
+      "sinais": [
+        "Visor da maquininha danificado, escuro ou escondido.",
+        "Vendedor insiste em segurar o cartão ou digitar por você.",
+        "Pressa e distração na hora de pagar."
+      ],
+      "protecao": [
+        "Sempre confira o valor no visor antes de digitar a senha.",
+        "Prefira pagar por aproximação com o celular e não solte o cartão.",
+        "Confira se o cartão devolvido é o seu (nome e final do número)."
+      ],
+      "regra_de_ouro": "Não viu o valor no visor? Não digite a senha.",
+      "exemplo": "Pode passar aqui, a tela da máquina tá meio apagada mas tá funcionando, é só digitar a senha.",
+      "fontes": []
+    },
+    {
+      "id": "pix-errado",
+      "titulo": "Golpe do ‘Pix por engano’",
+      "categoria": "pix",
+      "risco": "medio",
+      "resumo": "Alguém deposita (ou finge depositar) um valor na sua conta e pede para você devolver — muitas vezes para outra chave. Depois pede o dinheiro de volta pelo banco também, e você paga duas vezes.",
+      "como_funciona": [
+        "Chega mensagem: ‘fiz um Pix errado para você, pode devolver?’.",
+        "Às vezes o dinheiro nem entrou; mandam um comprovante falso.",
+        "Pedem a devolução para outra chave ou conta de terceiro.",
+        "Depois contestam o Pix original no banco e você perde o valor."
+      ],
+      "sinais": [
+        "Pedido de devolução para uma chave diferente da que enviou.",
+        "Comprovante enviado por foto, sem o dinheiro aparecer no extrato.",
+        "Insistência e urgência."
+      ],
+      "protecao": [
+        "Confira no extrato do app se o dinheiro realmente entrou.",
+        "Use o botão ‘Devolver’ do próprio Pix no app — ele devolve exatamente para quem enviou.",
+        "Na dúvida, procure seu banco antes de mexer no valor."
+      ],
+      "regra_de_ouro": "Devolução de Pix, só pelo botão ‘Devolver’ do app — nunca para outra chave.",
+      "exemplo": "Oi, desculpa, fiz um Pix de R$ 850 pra você por engano! Pode devolver nessa chave aqui que é da minha mãe? Preciso urgente.",
+      "fontes": [
+        {"nome": "Serasa — golpes com Pix", "url": "https://www.serasa.com.br/premium/blog/golpes-e-fraudes-com-pix/"}
+      ]
+    },
+    {
+      "id": "comprovante-falso",
+      "titulo": "Comprovante falso e Pix agendado",
+      "categoria": "pix",
+      "risco": "medio",
+      "resumo": "Na compra de um produto que você vende, o ‘comprador’ manda um comprovante falso ou de um Pix apenas agendado (e depois cancelado), e pede para você entregar a mercadoria.",
+      "como_funciona": [
+        "O comprador fecha negócio rápido e diz que já pagou.",
+        "Envia print de comprovante editado ou de Pix agendado.",
+        "Pressiona para enviar ou entregar o produto antes do dinheiro cair."
+      ],
+      "sinais": [
+        "‘Já paguei, olha o comprovante’ — mas nada no extrato.",
+        "Comprovante de agendamento, não de transferência concluída.",
+        "Pressa para retirar o produto."
+      ],
+      "protecao": [
+        "Só entregue depois de ver o dinheiro no extrato do app, nunca pelo comprovante.",
+        "Pix é instantâneo: se não caiu, não foi pago.",
+        "Desconfie de quem paga ‘sem pechinchar’ e com pressa."
+      ],
+      "regra_de_ouro": "Comprovante não é dinheiro. Confira no extrato.",
+      "exemplo": "Pronto, fiz o Pix, segue o comprovante! Pode mandar o motoboy buscar o celular? Às vezes demora umas horas pra cair.",
+      "fontes": [
+        {"nome": "Serasa — golpes com Pix (Pix agendado)", "url": "https://www.serasa.com.br/premium/blog/golpes-e-fraudes-com-pix/"}
+      ]
+    },
+    {
+      "id": "boleto-qr-adulterado",
+      "titulo": "Boleto ou QR Code adulterado",
+      "categoria": "pix",
+      "risco": "medio",
+      "resumo": "Boletos e QR Codes falsos parecem verdadeiros, mas o dinheiro vai para o golpista. Chegam por e-mail, WhatsApp ou até impressos e colados por cima do QR Code verdadeiro.",
+      "como_funciona": [
+        "Você recebe um boleto de conta que realmente tem (luz, escola, condomínio, plano).",
+        "O código de barras ou QR leva o pagamento para outra pessoa.",
+        "Só depois você descobre que a conta original continua em aberto."
+      ],
+      "sinais": [
+        "Na tela de pagamento, o nome do recebedor é de pessoa ou empresa desconhecida.",
+        "Boleto recebido por canal que a empresa não costuma usar.",
+        "Valor ou vencimento diferente do habitual."
+      ],
+      "protecao": [
+        "Antes de confirmar, leia o nome e o CNPJ/CPF do recebedor no app.",
+        "Prefira emitir a segunda via no site ou app oficial da empresa.",
+        "Em lojas, confira se o QR Code não é um adesivo colado por cima."
+      ],
+      "regra_de_ouro": "Antes de pagar, leia quem vai receber o dinheiro.",
+      "exemplo": "Segue em anexo a 2ª via atualizada do seu boleto de condomínio com desconto para pagamento até hoje.",
+      "fontes": []
+    },
+    {
+      "id": "whatsapp-clonado",
+      "titulo": "WhatsApp clonado (pedido de código)",
+      "categoria": "whatsapp",
+      "risco": "alto",
+      "resumo": "Criminosos tentam ativar o seu WhatsApp em outro aparelho e, para isso, precisam do código de 6 dígitos que chega por SMS. Se você passar o código, eles tomam sua conta e pedem dinheiro aos seus contatos.",
+      "como_funciona": [
+        "Alguém se passa por loja, pesquisa, consultório ou até um amigo e diz que vai mandar um código ‘de confirmação’.",
+        "Ou diz: ‘te mandei um código por engano, me repassa?’.",
+        "Com o código, o criminoso ativa seu WhatsApp e passa a pedir Pix para sua família."
+      ],
+      "sinais": [
+        "Qualquer pessoa pedindo um código que chegou por SMS ou WhatsApp.",
+        "Mensagem de ‘confirmação de cadastro’, ‘agendamento’ ou ‘prêmio’ que pede o código.",
+        "‘Mandei um código errado pra você’."
+      ],
+      "protecao": [
+        "Nunca repasse códigos de verificação, para ninguém.",
+        "Ative a ‘Confirmação em duas etapas’ no WhatsApp (Configurações > Conta).",
+        "Se perder a conta, reinstale o WhatsApp com seu número e avise seus contatos."
+      ],
+      "regra_de_ouro": "Código que chegou no seu celular é só seu. Ninguém precisa dele.",
+      "exemplo": "Olá! Para confirmar seu agendamento, enviamos um código de 6 dígitos por SMS. Pode me informar o código, por favor?",
+      "fontes": [
+        {"nome": "Correio Braziliense / Febraban — golpes mais reportados", "url": "https://www.correiobraziliense.com.br/cbradar/alerta-importante-para-quem-possui-conta-bancaria-em-2025/"}
+      ]
+    },
+    {
+      "id": "numero-novo",
+      "titulo": "Golpe do ‘troquei de número’ (falso parente ou amigo)",
+      "categoria": "whatsapp",
+      "risco": "alto",
+      "resumo": "Um número desconhecido usa a foto do seu filho, irmão ou amigo, diz que trocou de celular e logo pede um Pix ou para pagar um boleto ‘urgente’.",
+      "como_funciona": [
+        "Chega mensagem de número novo com a foto da pessoa (copiada das redes sociais).",
+        "‘Oi, mãe, troquei de número. Salva esse.’",
+        "Pouco depois: ‘preciso pagar um boleto hoje, o app do banco travou, te devolvo amanhã’."
+      ],
+      "sinais": [
+        "Número que não está salvo, sem histórico de conversa.",
+        "Pedido de dinheiro logo nas primeiras mensagens.",
+        "Desculpa para não falar por ligação ou chamada de vídeo.",
+        "Conta para pagamento em nome de outra pessoa."
+      ],
+      "protecao": [
+        "Não confie só na foto: veja se o contato está salvo e se há histórico de conversa.",
+        "Ligue para o número antigo da pessoa ou faça uma chamada de vídeo.",
+        "Faça uma pergunta que só a pessoa saberia responder.",
+        "Combine uma palavra-código com a família."
+      ],
+      "regra_de_ouro": "Número novo pedindo dinheiro? Ligue para o número antigo antes de qualquer Pix.",
+      "exemplo": "Oi mãe, troquei de número, salva esse. To com um problema, preciso pagar um boleto hoje ainda e meu app travou. Faz pra mim? Amanhã te devolvo.",
+      "fontes": [
+        {"nome": "Correio Braziliense — golpes do Pix em alta (jul/2026)", "url": "https://www.correiobraziliense.com.br/aqui/?p=33458"}
+      ]
+    },
+    {
+      "id": "perfil-falso-sorteio",
+      "titulo": "Perfis falsos de lojas, sorteios e promoções",
+      "categoria": "whatsapp",
+      "risco": "medio",
+      "resumo": "Perfis que imitam lojas, influenciadores ou marcas anunciam sorteios e ‘prêmios’. Para receber, você paga frete, taxa ou informa dados e códigos.",
+      "como_funciona": [
+        "Você comenta num sorteio e recebe mensagem: ‘você ganhou!’.",
+        "O perfil tem nome quase igual ao oficial, mas poucos seguidores ou sem selo.",
+        "Pedem taxa de envio, dados do cartão ou um código de confirmação."
+      ],
+      "sinais": [
+        "Prêmio que exige pagamento.",
+        "Perfil recém-criado ou com nome levemente diferente.",
+        "Contato por mensagem privada, não pelo perfil oficial."
+      ],
+      "protecao": [
+        "Sorteio legítimo não cobra para entregar prêmio.",
+        "Confira o perfil oficial da marca e o selo de verificação.",
+        "Nunca passe códigos recebidos por SMS."
+      ],
+      "regra_de_ouro": "Prêmio de verdade não cobra taxa.",
+      "exemplo": "Parabéns!! Você foi o ganhador do nosso sorteio de um iPhone. Para receber, pague apenas o frete de R$ 39,90 pelo link.",
+      "fontes": []
+    },
+    {
+      "id": "loja-falsa",
+      "titulo": "Loja falsa / preço bom demais",
+      "categoria": "compras",
+      "risco": "alto",
+      "resumo": "Sites e anúncios com preços muito abaixo do mercado, geralmente só com pagamento via Pix ou boleto. O produto nunca chega.",
+      "como_funciona": [
+        "Anúncio patrocinado em rede social com produto de marca a 70%, 80% ou 90% de desconto.",
+        "O site copia o visual de lojas conhecidas, mas o endereço é diferente.",
+        "Só aceita Pix ou boleto, e some depois do pagamento."
+      ],
+      "sinais": [
+        "Preço muito abaixo do valor real do item.",
+        "Só Pix ou boleto, sem cartão de crédito.",
+        "Site recém-criado, sem CNPJ, endereço ou reclamações registradas.",
+        "Contagem regressiva e ‘últimas unidades’."
+      ],
+      "protecao": [
+        "Compare o preço em lojas conhecidas: se está muito mais barato, desconfie.",
+        "Pesquise o nome da loja e o CNPJ em sites de reclamação.",
+        "Prefira cartão de crédito (virtual), que permite contestação.",
+        "Digite o endereço da loja em vez de clicar no anúncio."
+      ],
+      "regra_de_ouro": "Preço bom demais para ser verdade normalmente é golpe.",
+      "exemplo": "QUEIMA DE ESTOQUE: Air Fryer de R$ 699 por R$ 89,90 só hoje! Pagamento somente via Pix. Últimas unidades!",
+      "fontes": [
+        {"nome": "IstoÉ Dinheiro / Febraban — falsa venda lidera ranking (nov/2025)", "url": "https://istoedinheiro.com.br/golpe-da-falsa-venda-lidera-ranking"}
+      ]
+    },
+    {
+      "id": "falso-comprador-marketplace",
+      "titulo": "Falso comprador ou falsa intermediação em sites de venda",
+      "categoria": "compras",
+      "risco": "medio",
+      "resumo": "Quem vende em OLX, Facebook ou Mercado Livre recebe um ‘comprador’ que manda link falso de ‘pagamento garantido’ ou monta uma triangulação: o dinheiro de outra vítima cai na sua conta e você vira parte do golpe.",
+      "como_funciona": [
+        "O comprador pede para continuar a conversa no WhatsApp.",
+        "Envia link de ‘receber pagamento’ que pede dados do cartão ou uma ‘taxa de liberação’.",
+        "Na triangulação, ele anuncia seu produto mais barato para outra pessoa e manda essa pessoa pagar você."
+      ],
+      "sinais": [
+        "Pedido para sair da plataforma.",
+        "Link para você ‘receber’ que pede cartão ou taxa.",
+        "Quem paga não é quem negociou com você."
+      ],
+      "protecao": [
+        "Negocie e receba sempre dentro da plataforma.",
+        "Para receber dinheiro você não precisa informar cartão nem pagar nada.",
+        "Desconfie se o nome do pagador for diferente do comprador."
+      ],
+      "regra_de_ouro": "Para receber, você nunca precisa pagar nem informar o cartão.",
+      "exemplo": "Quero seu produto! Já paguei pelo sistema de pagamento seguro, clique no link para liberar o valor na sua conta. Só precisa confirmar os dados do cartão.",
+      "fontes": []
+    },
+    {
+      "id": "entrega-taxa",
+      "titulo": "Falsa encomenda retida / taxa de entrega",
+      "categoria": "compras",
+      "risco": "alto",
+      "resumo": "SMS ou e-mail em nome dos Correios ou de transportadoras diz que sua encomenda está retida e só será entregue após o pagamento de uma taxa por link.",
+      "como_funciona": [
+        "Mensagem com código de rastreio falso e logotipo de transportadora.",
+        "Diz que falta pagar taxa de importação, reentrega ou endereço incompleto.",
+        "O link leva a um site falso que cobra via Pix ou captura dados do cartão."
+      ],
+      "sinais": [
+        "Você nem está esperando encomenda.",
+        "Link encurtado ou com endereço que não é o oficial.",
+        "Prazo curto para pagar ou o pacote será devolvido."
+      ],
+      "protecao": [
+        "Rastreie pelo site ou app oficial, digitando o código.",
+        "Taxas de importação legítimas aparecem no rastreamento oficial, não por SMS com link.",
+        "Não clique no link."
+      ],
+      "regra_de_ouro": "Encomenda retida? Consulte o rastreio no site oficial, nunca pelo link da mensagem.",
+      "exemplo": "CORREIOS: Seu objeto BR8812345 está retido aguardando pagamento da taxa de reentrega. Regularize em até 24h: correios-entrega.site/rastreio",
+      "fontes": []
+    },
+    {
+      "id": "falso-leilao",
+      "titulo": "Falso leilão de veículos e imóveis",
+      "categoria": "compras",
+      "risco": "medio",
+      "resumo": "Sites que imitam leiloeiros oficiais anunciam carros e imóveis muito baratos. Você ‘arremata’, paga um sinal e o bem não existe.",
+      "como_funciona": [
+        "Site profissional com fotos de veículos e cronômetro de lances.",
+        "Você vence o lance e recebe ‘auto de arrematação’.",
+        "Pedem pagamento por Pix para conta de pessoa física ou empresa sem relação com o leiloeiro."
+      ],
+      "sinais": [
+        "Lances muito abaixo da tabela FIPE.",
+        "Pagamento para conta de terceiro.",
+        "Leiloeiro sem registro na Junta Comercial do estado."
+      ],
+      "protecao": [
+        "Confira o nome do leiloeiro na Junta Comercial.",
+        "Visite o pátio e veja o bem pessoalmente.",
+        "Desconfie de pagamento para CPF ou empresa diferente do leiloeiro."
+      ],
+      "regra_de_ouro": "Leilão muito barato e pagamento para terceiro = golpe.",
+      "exemplo": "Parabéns, seu lance foi o vencedor! Para garantir o veículo, faça o Pix de 30% de entrada em até 2 horas na conta da empresa parceira.",
+      "fontes": []
+    },
+    {
+      "id": "aluguel-falso",
+      "titulo": "Aluguel falso (temporada e imóveis)",
+      "categoria": "compras",
+      "risco": "medio",
+      "resumo": "Anúncios de casas de praia, apartamentos e chácaras que não existem ou não pertencem ao anunciante. Pedem sinal antecipado e somem.",
+      "como_funciona": [
+        "Fotos bonitas copiadas de outros anúncios, preço abaixo da média.",
+        "O ‘dono’ pede negociação só por WhatsApp e um sinal para reservar.",
+        "Na chegada, o imóvel não existe ou tem outro dono."
+      ],
+      "sinais": [
+        "Preço muito abaixo da região, principalmente em alta temporada.",
+        "Não aceita visita ou chamada de vídeo no local.",
+        "Pagamento fora da plataforma de reserva."
+      ],
+      "protecao": [
+        "Reserve e pague pela plataforma, nunca por fora.",
+        "Faça busca reversa das fotos do anúncio.",
+        "Peça chamada de vídeo no imóvel."
+      ],
+      "regra_de_ouro": "Não pague sinal fora da plataforma sem confirmar que o imóvel existe.",
+      "exemplo": "A casa está disponível no Réveillon por R$ 900 a semana. Para garantir, faz um Pix de 50% agora que te mando o contrato.",
+      "fontes": []
+    },
+    {
+      "id": "cnh-multa",
+      "titulo": "Falso Detran: CNH suspensa e multas",
+      "categoria": "governo",
+      "risco": "alto",
+      "resumo": "SMS ou WhatsApp em nome do Detran ou do Governo Federal diz que sua CNH será suspensa ou cassada e cobra uma ‘multa’ ou taxa por link, muitas vezes já exibindo seus dados reais.",
+      "como_funciona": [
+        "Mensagem fala em processo de suspensão ou cassação da CNH.",
+        "O link abre um site idêntico ao gov.br, com seu nome e CPF (vazados).",
+        "Cobra um valor via Pix para ‘regularizar’."
+      ],
+      "sinais": [
+        "Cobrança de multa por SMS ou WhatsApp com link.",
+        "Ameaça de suspensão imediata.",
+        "Pagamento via Pix para pessoa ou empresa estranha."
+      ],
+      "protecao": [
+        "Detran não notifica suspensão nem cobra multa por SMS com link.",
+        "Consulte multas no app oficial (Carteira Digital de Trânsito / CNH do Brasil) ou no site do Detran do seu estado.",
+        "Não clique no link."
+      ],
+      "regra_de_ouro": "Multa e CNH: consulte só no app ou site oficial.",
+      "exemplo": "DETRAN: Sua CNH está em processo de suspensão por multa vencida. Evite a cassação regularizando hoje: https://cnh-regulariza.online",
+      "fontes": [
+        {"nome": "Canaltech — golpe da CNH suspensa", "url": "https://canaltech.com.br/seguranca/golpe-da-cnh-suspensa-usa-sms-falso-alerta-detran-saiba-como-se-proteger/"},
+        {"nome": "Tribuna de Jundiaí — Associação Nacional dos Detrans alerta", "url": "https://tribunadejundiai.com.br/mais/brasil/detran-alerta-sobre-golpe/"}
+      ]
+    },
+    {
+      "id": "receita-federal",
+      "titulo": "Falsa Receita Federal: CPF irregular, malha fina e ‘taxa do Pix’",
+      "categoria": "governo",
+      "risco": "alto",
+      "resumo": "Mensagens em nome da Receita dizem que seu CPF será cancelado, que você caiu na malha fina ou que precisa pagar imposto sobre seus Pix. Cobram via link ou boleto falso.",
+      "como_funciona": [
+        "Aviso de pendência no CPF ou na declaração do Imposto de Renda.",
+        "Link para ‘regularizar’ ou ‘DARF’ falso.",
+        "Aproveitam boatos sobre ‘taxação do Pix’ para cobrar valores inexistentes."
+      ],
+      "sinais": [
+        "Cobrança por SMS, WhatsApp ou e-mail com link.",
+        "Ameaça de cancelamento do CPF ou bloqueio de contas.",
+        "Pagamento via Pix para conta de pessoa física."
+      ],
+      "protecao": [
+        "Consulte sua situação apenas no site ou app da Receita (gov.br).",
+        "A Receita não cobra por WhatsApp nem envia link de pagamento por SMS.",
+        "Pix para pessoas físicas continua gratuito; desconfie de qualquer ‘taxa do Pix’."
+      ],
+      "regra_de_ouro": "Receita Federal não cobra imposto por SMS ou WhatsApp.",
+      "exemplo": "RECEITA FEDERAL: Seu CPF apresenta irregularidade e será suspenso em 48h. Regularize pagando a guia: receita-regulariza.top",
+      "fontes": [
+        {"nome": "Olhar Digital — novas regras do Pix e fake news (fev/2026)", "url": "https://olhardigital.com.br/2026/02/02/seguranca/golpe-no-pix-novas-regras-de-seguranca-sao-obrigatorias-a-partir-de-hoje/"}
+      ]
+    },
+    {
+      "id": "falso-inss",
+      "titulo": "Falso INSS: prova de vida, revisão e descontos",
+      "categoria": "governo",
+      "risco": "alto",
+      "resumo": "Aposentados recebem ligações e mensagens sobre bloqueio do benefício, prova de vida, revisão ou ‘devolução de descontos’. Pedem dados, selfies, senhas do gov.br ou pagamento de taxa.",
+      "como_funciona": [
+        "Falso servidor diz que o benefício será suspenso por falta de prova de vida.",
+        "Ou oferece ‘revisão’ ou ressarcimento de descontos mediante taxa.",
+        "Pede selfie, foto de documento e senha do gov.br para contratar empréstimo consignado no nome da vítima."
+      ],
+      "sinais": [
+        "Pedido de senha do gov.br, selfie ou foto de documento.",
+        "Taxa para receber revisão ou ressarcimento.",
+        "Visita de ‘funcionário’ não agendada."
+      ],
+      "protecao": [
+        "Consulte tudo pelo app ou site Meu INSS ou pelo telefone 135.",
+        "O INSS não cobra para fazer revisão ou devolver valores.",
+        "Nunca passe a senha do gov.br."
+      ],
+      "regra_de_ouro": "INSS: só pelo Meu INSS ou 135. Ninguém cobra para liberar benefício.",
+      "exemplo": "INSS informa: seu benefício será bloqueado por falta de prova de vida. Para evitar, envie uma selfie segurando seu documento e confirme sua senha gov.br.",
+      "fontes": []
+    },
+    {
+      "id": "valores-a-receber",
+      "titulo": "Falsos ‘valores a receber’ e dinheiro esquecido",
+      "categoria": "governo",
+      "risco": "medio",
+      "resumo": "Mensagens dizem que você tem dinheiro esquecido no Banco Central, indenização ou restituição e pedem taxa, dados bancários ou senha para liberar.",
+      "como_funciona": [
+        "Aviso de valor ‘disponível para resgate’ com prazo curto.",
+        "Link para site falso que imita o Banco Central.",
+        "Pedem pagamento de taxa ou dados de acesso do banco."
+      ],
+      "sinais": [
+        "Contato ativo: o Banco Central não manda mensagem sobre valores a receber.",
+        "Cobrança para liberar o dinheiro.",
+        "Links fora do domínio bcb.gov.br."
+      ],
+      "protecao": [
+        "Consulte só em valoresareceber.bcb.gov.br, digitando o endereço.",
+        "O resgate oficial é gratuito.",
+        "Não clique em links recebidos."
+      ],
+      "regra_de_ouro": "O Banco Central não manda mensagem sobre dinheiro esquecido nem cobra para devolver.",
+      "exemplo": "Você possui R$ 2.347,18 em valores a receber no Banco Central. Resgate até hoje: bcb-valores.click",
+      "fontes": []
+    },
+    {
+      "id": "golpe-tarefas",
+      "titulo": "Golpe das tarefas / renda extra fácil",
+      "categoria": "trabalho",
+      "risco": "alto",
+      "resumo": "Um ‘recrutador’ oferece dinheiro para curtir vídeos, avaliar produtos ou seguir perfis. Paga pequenos valores no início e depois exige depósitos cada vez maiores para liberar ‘tarefas premium’ ou sacar.",
+      "como_funciona": [
+        "Contato por WhatsApp ou Telegram em nome de empresas conhecidas.",
+        "Primeiras tarefas pagam R$ 5 a R$ 20 de verdade, para gerar confiança.",
+        "Você é levado a um grupo e a ‘investir’ para ganhar mais.",
+        "Na hora de sacar, cobram taxa de liberação — e somem."
+      ],
+      "sinais": [
+        "Dinheiro alto para tarefas muito simples.",
+        "Contratação sem entrevista nem contrato.",
+        "Pedido de depósito para continuar trabalhando ou sacar."
+      ],
+      "protecao": [
+        "Emprego de verdade não pede para você pagar para trabalhar.",
+        "Confira vagas no site oficial da empresa.",
+        "Saia do grupo e bloqueie o contato."
+      ],
+      "regra_de_ouro": "Pagar para trabalhar não é emprego, é golpe.",
+      "exemplo": "Olá! Sou recrutadora da loja e estamos selecionando pessoas para trabalhar de casa curtindo vídeos. Ganhe de R$ 300 a R$ 1.500 por dia!",
+      "fontes": [
+        {"nome": "Serasa — golpe da renda extra", "url": "https://www.serasa.com.br/premium/blog/golpe-renda-extra/"},
+        {"nome": "Canaltech — falsa oferta de emprego com tarefas", "url": "https://canaltech.com.br/seguranca/golpe-com-falsa-oferta-de-emprego-promete-ganhos-ao-realizar-tarefas-simples/"}
+      ]
+    },
+    {
+      "id": "falsa-vaga",
+      "titulo": "Falsa vaga de emprego com taxa",
+      "categoria": "trabalho",
+      "risco": "medio",
+      "resumo": "Processo seletivo falso aprova você rapidamente e depois cobra por curso obrigatório, uniforme, exame admissional ou ‘cadastro’. Também é usado para roubar documentos.",
+      "como_funciona": [
+        "Vaga atraente, salário alto e aprovação quase imediata.",
+        "Pedem cópias de documentos, selfie e dados bancários.",
+        "Cobram uma taxa antes da contratação."
+      ],
+      "sinais": [
+        "Pagamento para ser contratado.",
+        "Aprovação sem entrevista real.",
+        "E-mail de recrutador em domínio gratuito ou desconhecido."
+      ],
+      "protecao": [
+        "Empresas sérias não cobram de candidatos.",
+        "Confirme a vaga no site ou LinkedIn oficial da empresa.",
+        "Só envie documentos depois de confirmar a empresa."
+      ],
+      "regra_de_ouro": "Vaga que cobra do candidato é golpe.",
+      "exemplo": "Você foi aprovado! Para iniciar, é obrigatório o curso de integração no valor de R$ 149, pago via Pix até amanhã.",
+      "fontes": []
+    },
+    {
+      "id": "investimento-milagroso",
+      "titulo": "Investimento milagroso, pirâmide e cripto",
+      "categoria": "trabalho",
+      "risco": "alto",
+      "resumo": "Promessas de lucro garantido e alto, ‘robôs de trader’, sinais de cripto ou plataformas que rendem por dia. Os primeiros saques funcionam; depois tudo trava.",
+      "como_funciona": [
+        "Anúncio com famoso ou ‘especialista’ mostrando lucros diários.",
+        "Plataforma mostra seu saldo subindo para você investir mais.",
+        "Para sacar, exigem taxa, imposto ou novo depósito."
+      ],
+      "sinais": [
+        "Lucro ‘garantido’ e ‘sem risco’.",
+        "Rendimento de vários % ao dia ou ao mês.",
+        "Bônus por indicar amigos.",
+        "Empresa sem registro na CVM."
+      ],
+      "protecao": [
+        "Investimento sem risco e com retorno alto não existe.",
+        "Consulte a empresa no site da CVM.",
+        "Nunca invista por indicação de quem você conheceu pela internet."
+      ],
+      "regra_de_ouro": "Lucro alto e garantido é a assinatura do golpe.",
+      "exemplo": "Nosso robô de IA rende 3% ao dia com lucro garantido e sem risco! Invista a partir de R$ 200 e dobre seu dinheiro em 30 dias.",
+      "fontes": []
+    },
+    {
+      "id": "falso-advogado",
+      "titulo": "Golpe do falso advogado",
+      "categoria": "justica",
+      "risco": "alto",
+      "resumo": "Criminosos usam dados reais de processos judiciais e se passam pelo seu advogado (com nome e foto dele). Dizem que você ganhou a ação e pedem pagamento de ‘custas’ ou ‘taxa’ para liberar o valor.",
+      "como_funciona": [
+        "Mensagem de número diferente, com foto e nome do seu advogado.",
+        "Citam número do processo, vara e valores reais.",
+        "Pedem Pix para custas, alvará ou impostos — às vezes simulam audiência com voz clonada por IA.",
+        "Em algumas versões pedem selfie ou vídeo para ‘validação’."
+      ],
+      "sinais": [
+        "Número de telefone diferente do que você conhece.",
+        "Pedido de pagamento para liberar valor de ação.",
+        "Pedido de selfie ou vídeo do rosto.",
+        "Urgência: ‘o alvará vence hoje’."
+      ],
+      "protecao": [
+        "Ligue para o seu advogado pelo número que você já tinha ou vá ao escritório.",
+        "Valores de ação não são liberados mediante pagamento por Pix ao advogado.",
+        "Denuncie à OAB do seu estado."
+      ],
+      "regra_de_ouro": "Número diferente pedindo dinheiro para liberar ação? Ligue para o seu advogado.",
+      "exemplo": "Dr. Ricardo aqui. Boa notícia: sua ação foi ganha e o alvará de R$ 38.000 já saiu. Para liberar hoje, é preciso pagar as custas de R$ 1.200 via Pix.",
+      "fontes": [
+        {"nome": "OAB SP — golpe do falso advogado já soma milhares de denúncias", "url": "https://www.oabsp.org.br/noticia/26-02-06-1718-golpe-do-falso-advogado-ja-soma-4388-denuncias-e-acende-alerta-em-todo-o-pais"},
+        {"nome": "Migalhas — OAB/RJ reforça campanha (jun/2026)", "url": "https://www.migalhas.com.br/quentes/458009/oab-rj-reforca-campanha-contra-o-golpe-do-falso-advogado"}
+      ]
+    },
+    {
+      "id": "falsa-cobranca-judicial",
+      "titulo": "Falsa intimação e cobrança judicial",
+      "categoria": "justica",
+      "risco": "medio",
+      "resumo": "Mensagens ou e-mails falam em ‘processo aberto’, ‘mandado’ ou ‘acordo extrajudicial’ e ameaçam com prisão, protesto ou bloqueio de bens se você não pagar hoje.",
+      "como_funciona": [
+        "Aviso assustador com número de processo inventado.",
+        "Link para ‘ver a intimação’ (com vírus) ou boleto de ‘acordo’.",
+        "Pressão para pagar antes de ‘ser preso’ ou ‘ter o nome protestado’."
+      ],
+      "sinais": [
+        "Ameaça de prisão por dívida comum.",
+        "Intimação por WhatsApp com link e cobrança.",
+        "Prazo de horas para pagar."
+      ],
+      "protecao": [
+        "Consulte processos no site do tribunal pelo seu CPF.",
+        "Oficial de justiça não cobra por Pix.",
+        "Não abra anexos nem links."
+      ],
+      "regra_de_ouro": "Justiça não cobra dívida por Pix nem ameaça prisão por mensagem.",
+      "exemplo": "NOTIFICAÇÃO EXTRAJUDICIAL: consta processo aberto em seu CPF. Evite mandado de prisão e protesto realizando o acordo hoje pelo link.",
+      "fontes": []
+    },
+    {
+      "id": "voz-clonada",
+      "titulo": "Voz e vídeo clonados por inteligência artificial",
+      "categoria": "ia",
+      "risco": "alto",
+      "resumo": "Com poucos segundos de áudio de redes sociais, golpistas clonam a voz de filhos, netos ou chefes e mandam áudios ou fazem ligações pedindo dinheiro urgente.",
+      "como_funciona": [
+        "Copiam a voz de vídeos públicos.",
+        "Mandam áudio ‘confirmando’ a história do número novo ou de uma emergência.",
+        "A voz conhecida faz a vítima baixar a guarda e fazer o Pix."
+      ],
+      "sinais": [
+        "Pedido de dinheiro urgente, mesmo com a voz certa.",
+        "A pessoa evita responder perguntas pessoais ou desliga.",
+        "Trejeitos estranhos, respostas genéricas, áudio ‘robótico’."
+      ],
+      "protecao": [
+        "Combine uma palavra-código com a família para emergências.",
+        "Desligue e ligue de volta para o número que você conhece.",
+        "Faça uma pergunta que só a pessoa saberia."
+      ],
+      "regra_de_ouro": "Voz conhecida não é prova. Confirme por outro canal.",
+      "exemplo": "(áudio) Pai, sou eu! Meu celular quebrou, tô usando esse emprestado. Bati o carro e preciso pagar o guincho agora, faz um Pix pra essa chave?",
+      "fontes": [
+        {"nome": "WeLiveSecurity (ESET) — palavra de segurança contra golpes com IA", "url": "https://www.welivesecurity.com/pt/seguranca-digital/palavra-de-seguranca-como-se-proteger-de-golpes-com-ia/"}
+      ]
+    },
+    {
+      "id": "deepfake-anuncio",
+      "titulo": "Anúncios com famosos e médicos falsos (deepfake)",
+      "categoria": "ia",
+      "risco": "medio",
+      "resumo": "Vídeos gerados por IA mostram celebridades, jornalistas ou ‘médicos’ recomendando investimentos, remédios milagrosos ou programas do governo que não existem.",
+      "como_funciona": [
+        "Vídeo patrocinado com rosto e voz de alguém famoso.",
+        "Promessa de cura, emagrecimento, renda ou benefício do governo.",
+        "Link para compra, cadastro ou pagamento."
+      ],
+      "sinais": [
+        "Boca fora de sincronia, piscadas estranhas, voz metálica.",
+        "Promessas milagrosas.",
+        "A notícia não aparece em nenhum veículo sério."
+      ],
+      "protecao": [
+        "Procure a informação nos perfis oficiais do famoso ou em sites de notícias.",
+        "Remédios só com prescrição; programas do governo só no gov.br.",
+        "Denuncie o anúncio na própria rede social."
+      ],
+      "regra_de_ouro": "Famoso no anúncio não é garantia de nada.",
+      "exemplo": "(vídeo) ‘Eu mesmo uso esse método e ganho R$ 5 mil por semana. Clique e garanta sua vaga antes que o governo proíba!’",
+      "fontes": [
+        {"nome": "Correio Braziliense — deepfakes em golpes (out/2026)", "url": "https://www.correiobraziliense.com.br/cbradar/golpes-com-deepfake-e-voz-clonada/"}
+      ]
+    },
+    {
+      "id": "falso-sequestro",
+      "titulo": "Falso sequestro e falsa emergência",
+      "categoria": "pessoal",
+      "risco": "alto",
+      "resumo": "Ligação com choro ou gritos diz que um familiar foi sequestrado, preso ou sofreu acidente. Pedem dinheiro imediato e que você não desligue.",
+      "como_funciona": [
+        "Ligam geralmente de madrugada ou em horário de aula/trabalho.",
+        "Usam informações das redes sociais para parecer real.",
+        "Mantêm você na linha para que não consiga falar com o familiar."
+      ],
+      "sinais": [
+        "‘Não desligue’, ‘não avise ninguém’.",
+        "Pedido de Pix ou depósito imediato.",
+        "Não deixam você falar com a pessoa com calma."
+      ],
+      "protecao": [
+        "Desligue e ligue para o familiar ou para alguém que esteja com ele.",
+        "Não forneça nomes nem informações durante a ligação.",
+        "Ligue para o 190."
+      ],
+      "regra_de_ouro": "Em emergência que pede dinheiro, desligue e confirme com a pessoa.",
+      "exemplo": "Estamos com seu filho. Se desligar ou avisar alguém ele morre. Faça um Pix de R$ 5 mil agora.",
+      "fontes": []
+    },
+    {
+      "id": "golpe-do-amor",
+      "titulo": "Golpe do amor (romance virtual)",
+      "categoria": "pessoal",
+      "risco": "alto",
+      "resumo": "Um perfil atraente conquista a vítima por semanas ou meses e então pede dinheiro: para viagem, emergência, liberar ‘presente’ retido na alfândega ou investir junto.",
+      "como_funciona": [
+        "Perfil de militar, médico ou empresário estrangeiro, sempre longe.",
+        "Muita atenção e declarações rápidas de amor.",
+        "Aparece um problema que só dinheiro resolve, ou um pacote preso que exige taxa."
+      ],
+      "sinais": [
+        "Nunca aceita chamada de vídeo ou encontro.",
+        "Pedido de dinheiro, por qualquer motivo.",
+        "Presentes ou heranças que dependem de taxa."
+      ],
+      "protecao": [
+        "Faça busca reversa das fotos do perfil.",
+        "Não envie dinheiro a quem você nunca encontrou pessoalmente.",
+        "Converse com alguém de confiança sobre o relacionamento."
+      ],
+      "regra_de_ouro": "Quem ama de verdade não pede Pix para liberar presente.",
+      "exemplo": "Meu amor, o presente que te mandei ficou preso na alfândega. Preciso que você pague a taxa de liberação de R$ 2.300 para recebê-lo.",
+      "fontes": []
+    }
+  ]
+}

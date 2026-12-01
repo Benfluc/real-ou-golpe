@@ -1,0 +1,61 @@
+{% extends "base.html" %}
+{% block titulo %}{{ golpe.titulo }} — Real ou Golpe?{% endblock %}
+{% block conteudo %}
+{% set cat = categorias_por_id[golpe.categoria] %}
+<p class="pequeno"><a href="{{ url_for('catalogo') }}">← Todos os golpes</a> · <a href="{{ url_for('catalogo', categoria=cat.id) }}">{{ cat.icone }} {{ cat.nome }}</a></p>
+
+<article class="detalhe grade grade-2">
+  <div class="grade" style="align-content:start">
+    <div class="card">
+      <span class="etiqueta {{ golpe.risco }}">{{ 'Risco alto' if golpe.risco == 'alto' else 'Risco médio' }}</span>
+      <h1>{{ golpe.titulo }}</h1>
+      <p style="font-size:1.08rem">{{ golpe.resumo }}</p>
+      <div class="regra-destaque">💡 {{ golpe.regra_de_ouro }}</div>
+    </div>
+
+    <div class="card">
+      <h2>Como funciona</h2>
+      <ol class="passos">{% for p in golpe.como_funciona %}<li>{{ p }}</li>{% endfor %}</ol>
+    </div>
+
+    <div class="card">
+      <h2>🚩 Sinais de alerta</h2>
+      <ul class="itens">{% for s in golpe.sinais %}<li>{{ s }}</li>{% endfor %}</ul>
+    </div>
+
+    <div class="card">
+      <h2>🛡️ Como se proteger</h2>
+      <ul class="itens">{% for p in golpe.protecao %}<li>{{ p }}</li>{% endfor %}</ul>
+    </div>
+  </div>
+
+  <aside class="grade" style="align-content:start">
+    <div class="card">
+      <h3>Como a mensagem costuma chegar</h3>
+      <div class="exemplo">{{ golpe.exemplo }}</div>
+      <form method="post" action="{{ url_for('verificar') }}#resultado" style="margin-top:1rem">
+        <input type="hidden" name="texto" value="{{ golpe.exemplo }}">
+        <button class="botao secundario" type="submit">🔍 Ver a análise deste exemplo</button>
+      </form>
+    </div>
+
+    {% if golpe.fontes %}
+    <div class="card">
+      <h3>Fontes</h3>
+      <ul class="itens pequeno">
+        {% for f in golpe.fontes %}<li><a href="{{ f.url }}" target="_blank" rel="noopener">{{ f.nome }}</a></li>{% endfor %}
+      </ul>
+    </div>
+    {% endif %}
+
+    {% if relacionados %}
+    <div class="card">
+      <h3>Golpes parecidos</h3>
+      <ul class="itens">
+        {% for r in relacionados %}<li><a href="{{ url_for('golpe', golpe_id=r.id) }}">{{ r.titulo }}</a></li>{% endfor %}
+      </ul>
+    </div>
+    {% endif %}
+  </aside>
+</article>
+{% endblock %}

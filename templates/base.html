@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block titulo %}Real ou Golpe?{% endblock %}</title>
+  <meta name="description" content="Real ou Golpe? Verifique mensagens suspeitas e conheça os principais golpes e fraudes do Brasil reunidos em um só lugar.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛡️</text></svg>">
+</head>
+<body>
+  <header class="topo">
+    <div class="container">
+      <a class="logo" href="{{ url_for('verificar') }}"><span class="selo">🛡️</span> Real ou <em>Golpe?</em></a>
+      <button class="botao-menu" aria-label="Abrir menu" onclick="document.querySelector('.menu').classList.toggle('aberto')">☰</button>
+      <nav class="menu">
+        <a href="{{ url_for('verificar') }}" class="{{ 'ativo' if pagina == 'verificar' }}">Verificar</a>
+        <a href="{{ url_for('catalogo') }}" class="{{ 'ativo' if pagina in ('catalogo', 'golpe') }}">Golpes</a>
+        <a href="{{ url_for('dicas') }}" class="{{ 'ativo' if pagina == 'dicas' }}">Dicas</a>
+        <a href="{{ url_for('quiz') }}" class="{{ 'ativo' if pagina == 'quiz' }}">Quiz</a>
+        <a href="{{ url_for('pagina_alertas') }}" class="{{ 'ativo' if pagina == 'pagina_alertas' }}">Alertas</a>
+        <a href="{{ url_for('sobre') }}" class="{{ 'ativo' if pagina == 'sobre' }}">Sobre</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    {% block conteudo %}{% endblock %}
+  </main>
+
+  <footer>
+    <div class="container">
+      <span>🛡️ <strong>Real ou Golpe?</strong> — ferramenta educativa. Na dúvida, confirme sempre pelo canal oficial.</span>
+      <span>Base atualizada em {{ atualizado_em }} · Emergência: 190 · INSS: 135</span>
+    </div>
+  </footer>
+  {% block scripts %}{% endblock %}
+</body>
+</html>

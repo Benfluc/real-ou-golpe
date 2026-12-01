@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block titulo %}Alertas recentes — Real ou Golpe?{% endblock %}
+{% block conteudo %}
+<section class="hero">
+  <h1>Alertas <span class="degrade">recentes</span></h1>
+  <p>Notícias dos últimos 30 dias sobre golpes e fraudes, reunidas automaticamente do Google Notícias.</p>
+</section>
+
+<div class="card">
+  {% if noticias %}
+  <ul class="noticias">
+    {% for n in noticias %}
+    <li>
+      <a href="{{ n.link }}" target="_blank" rel="noopener">{{ n.titulo }}</a>
+      <small>{{ n.fonte }}{% if n.data %} · {{ n.data.strftime('%d/%m/%Y') }}{% endif %}</small>
+    </li>
+    {% endfor %}
+  </ul>
+  {% else %}
+  <p>Não foi possível buscar as notícias agora (sem conexão ou serviço indisponível). O <a href="{{ url_for('catalogo') }}">catálogo de golpes</a> continua disponível.</p>
+  {% endif %}
+  <p class="pequeno suave" style="margin-bottom:0">As notícias vêm de veículos de terceiros e são exibidas apenas como referência.</p>
+</div>
+{% endblock %}

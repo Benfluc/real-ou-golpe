@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+{% block titulo %}Sobre — Real ou Golpe?{% endblock %}
+{% block conteudo %}
+<section class="hero">
+  <h1>Como o <span class="degrade">Real ou Golpe?</span> funciona</h1>
+</section>
+
+<div class="grade grade-2">
+  <div class="grade" style="align-content:start">
+    <div class="card">
+      <h2>O verificador</h2>
+      <p>O texto é comparado com <strong>{{ n_sinais }} sinais</strong> que aparecem nos golpes mais comuns (pedido de senha, código do WhatsApp, motoboy, número novo pedindo Pix, taxa para liberar valor, links falsos…) e com <strong>{{ n_combos }} combinações</strong> de sinais que, juntos, indicam um roteiro de golpe conhecido.</p>
+      <p>Alguns sinais são <strong>críticos</strong>: sozinhos já bastam para classificar como golpe, porque nenhuma empresa séria faz aquilo (por exemplo, pedir senha ou buscar cartão em casa).</p>
+      <p>Os links são examinados à parte: encurtadores, terminações incomuns (.xyz, .top, .online…), nomes de bancos e órgãos em endereços não oficiais e links sem https.</p>
+      <p>Cada alerta vem com a explicação do motivo e o trecho destacado na mensagem.</p>
+    </div>
+    <div class="card">
+      <h2>Limitações</h2>
+      <ul class="itens">
+        <li>É uma análise por regras: pode deixar passar um golpe novo ou escrito de forma diferente, e pode marcar como suspeita uma mensagem verdadeira.</li>
+        <li>“Nenhum sinal conhecido” <strong>não</strong> significa que a mensagem é verdadeira.</li>
+        <li>Não analisa áudios, imagens ou vídeos — descreva o que foi dito para analisar o texto.</li>
+        <li>A decisão final é sempre sua: confirme pelo canal oficial que você mesmo procurou.</li>
+      </ul>
+    </div>
+  </div>
+  <aside class="grade" style="align-content:start">
+    <div class="card">
+      <h3>Privacidade</h3>
+      <p class="suave">A mensagem é analisada no momento e não é armazenada. Mesmo assim, não cole senhas, números de cartão ou documentos.</p>
+    </div>
+    <div class="card">
+      <h3>De onde vêm as informações</h3>
+      <p class="suave">Alertas e orientações da Febraban, Banco Central, OAB, Detrans, Idec, Serasa e veículos de imprensa. Cada golpe do catálogo lista suas fontes.</p>
+    </div>
+    <div class="card">
+      <h3>API</h3>
+      <p class="suave pequeno"><code>POST /api/verificar</code> com <code>{"texto": "..."}</code><br><code>GET /api/golpes?q=pix</code><br><code>GET /api/quiz</code> · <code>GET /api/alertas</code></p>
+    </div>
+  </aside>
+</div>
+{% endblock %}

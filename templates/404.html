@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% block titulo %}Página não encontrada — Real ou Golpe?{% endblock %}
+{% block conteudo %}
+<section class="hero">
+  <h1>🤔 Página não encontrada</h1>
+  <p>O endereço pode estar errado. <a href="{{ url_for('verificar') }}">Voltar ao verificador</a> ou <a href="{{ url_for('catalogo') }}">ver o catálogo de golpes</a>.</p>
+</section>
+{% endblock %}

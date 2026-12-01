@@ -1,0 +1,129 @@
+import pytest
+
+from realgolpe import alertas, analisador, base
+
+
+# ---------------------------------------------------------------- golpes
+@pytest.mark.parametrize("texto", [
+    "Banco solicitou dados do cartão, senha ou token",
+    "Banco informou compra alta no cartão e pediu dados para cancelar a compra",
+    "Banco disse que enviaria motoboy até a casa do cliente para recolher cartão",
+    "Recebi mensagem pedindo para usar número do telefone para confirmação",
+    "Advogado solicitando valor para liberar valor de ação",
+    "Oi mãe, troquei de número, salva esse. Preciso pagar um boleto hoje, faz pra mim?",
+    "Te mandei um código por engano, pode me repassar os 6 dígitos?",
+    "Para sua segurança instale o aplicativo AnyDesk e me passe o código.",
+    "Transfira seu saldo para uma conta segura enquanto resolvemos a fraude.",
+    "DETRAN: sua CNH será suspensa. Pague a multa hoje em https://cnh-regulariza.online",
+    "Você foi aprovado! O curso obrigatório de integração custa R$ 149 via Pix.",
+    "Crédito aprovado mesmo negativado! Pague a taxa de liberação de R$ 300.",
+])
+def test_golpes_classicos_sao_golpe(texto):
+    assert analisador.analisar(texto).veredito == "golpe"
+
+
+def test_todos_os_exemplos_do_catalogo_sao_ao_menos_atencao():
+    for golpe in base.golpes():
+        r = analisador.analisar(golpe["exemplo"])
+        assert r.veredito in ("golpe", "suspeito", "atencao"), golpe["id"]
+
+
+def test_preco_muito_baixo_e_suspeito():
+    assert analisador.analisar("Preços muito abaixo do valor real do item").veredito in ("suspeito", "golpe")
+
+
+# ------------------------------------------------------------- legítimos
+@pytest.mark.parametrize("texto", [
+    "Seu código do WhatsApp: 123-456. Não compartilhe este código com ninguém.",
+    "Nunca informe sua senha a ninguém. O banco nunca liga pedindo dados.",
+    "Oi mãe, tudo bem? Domingo vamos almoçar aí, levo a sobremesa.",
+    "Lembrete: sua consulta é amanhã às 14h. Responda SIM para confirmar presença.",
+    "Itaú: compra aprovada de R$ 52,30 no cartão final 1234. Se não reconhecer, acesse o app oficial.",
+    "Você recebeu um Pix de R$ 150,00 de JOAO SILVA.",
+])
+def test_mensagens_legitimas_nao_sao_golpe(texto):
+    assert analisador.analisar(texto).veredito in ("sem_sinais", "atencao")
+
+
+# ------------------------------------------------------------------ links
+def test_links():
+    assert "link_encurtado" in analisador.analisar_link("https://bit.ly/abc")["problemas"]
+    assert "link_falso" in analisador.analisar_link("https://itau-seguranca.xyz/login")["problemas"]
+    oficial = analisador.analisar_link("https://www.gov.br/receitafederal")
+    assert oficial["oficial"] and not oficial["problemas"]
+
+
+# --------------------------------------------------------------- estrutura
+def test_normalizar_preserva_tamanho():
+    texto = "Atenção: sua conexão está ÇÃO ãé"
+    assert len(analisador.normalizar(texto)) == len(texto)
+
+
+def test_segmentos_reconstroem_texto():
+    texto = "Urgente! Informe sua senha e o token agora: bit.ly/x"
+    r = analisador.analisar(texto)
+    assert "".join(p["texto"] for p in r.segmentos()) == texto
+    assert any(p["marcado"] for p in r.segmentos())
+
+
+def test_para_dict_serializavel():
+    import json
+    json.dumps(analisador.analisar("faz um pix urgente").para_dict(), ensure_ascii=False)
+
+
+def test_ids_de_golpes_referenciados_existem():
+    ids = {g["id"] for g in base.golpes()}
+    for s in list(analisador.SINAIS) + list(analisador.SINAIS_LINK.values()):
+        assert set(s.golpes) <= ids, s.id
+    for c in analisador.COMBOS:
+        assert set(c.golpes) <= ids, c.id
+        sinais = set(analisador.SINAIS_POR_ID) | set(analisador.SINAIS_LINK)
+        for grupo in c.requer:
+            assert set(grupo) <= sinais, c.id
+    for q in base.carregar_quiz():
+        assert q["golpe_id"] is None or q["golpe_id"] in ids
+
+
+def test_busca_catalogo():
+    assert any(g["id"] == "motoboy-cartao" for g in base.buscar_golpes("motoboy"))
+    assert all(g["categoria"] == "pix" for g in base.buscar_golpes(categoria="pix"))
+
+
+def test_interpretar_rss():
+    xml = b"""<?xml version="1.0"?><rss><channel>
+    <item><title>Novo golpe do Pix preocupa - Jornal X</title><link>https://x.com/a</link>
+    <pubDate>Mon, 30 Nov 2026 10:00:00 GMT</pubDate><source url="https://x.com">Jornal X</source></item>
+    </channel></rss>"""
+    itens = alertas.interpretar_rss(xml)
+    assert itens[0]["titulo"] == "Novo golpe do Pix preocupa"
+    assert itens[0]["fonte"] == "Jornal X"
+
+
+# --------------------------------------------------------------------- app
+@pytest.fixture
+def cliente(monkeypatch):
+    monkeypatch.setenv("REAL_OU_GOLPE_OFFLINE", "1")
+    from app import criar_app
+    return criar_app().test_client()
+
+
+@pytest.mark.parametrize("rota", ["/", "/golpes", "/golpes?q=pix", "/golpes/falso-advogado", "/dicas", "/quiz", "/alertas", "/sobre"])
+def test_paginas(cliente, rota):
+    assert cliente.get(rota).status_code == 200
+
+
+def test_pagina_inexistente(cliente):
+    assert cliente.get("/golpes/nao-existe").status_code == 404
+
+
+def test_post_verificar(cliente):
+    resp = cliente.post("/", data={"texto": "Oi pai, troquei de número, faz um Pix urgente?"})
+    assert resp.status_code == 200
+    assert "É GOLPE" in resp.get_data(as_text=True)
+
+
+def test_api(cliente):
+    resp = cliente.post("/api/verificar", json={"texto": "Informe sua senha e token"})
+    assert resp.get_json()["veredito"] == "golpe"
+    assert cliente.post("/api/verificar", json={}).status_code == 400
+    assert len(cliente.get("/api/golpes").get_json()) == len(base.golpes())

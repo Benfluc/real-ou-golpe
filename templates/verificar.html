@@ -1,0 +1,172 @@
+{% extends "base.html" %}
+{% block titulo %}Real ou Golpe? — verifique mensagens suspeitas{% endblock %}
+{% block conteudo %}
+<section class="hero">
+  <h1>Recebeu algo estranho?<br><span class="degrade">Descubra se é real ou golpe.</span></h1>
+  <p>Cole a mensagem, o SMS ou o e-mail — ou descreva o que aconteceu na ligação. Mostramos os sinais de golpe e o que fazer.</p>
+</section>
+
+<div class="grade grade-2">
+  <div>
+    <form class="card" method="post" action="{{ url_for('verificar') }}#resultado">
+      <label for="texto" class="pequeno suave">Mensagem ou situação</label>
+      <div class="caixa-texto">
+        <textarea id="texto" name="texto" maxlength="{{ limite }}" required
+          placeholder="Ex.: Oi mãe, troquei de número. Preciso pagar um boleto hoje, faz um Pix pra mim?">{{ texto }}</textarea>
+        <span class="contador" id="contador">0/{{ limite }}</span>
+      </div>
+      <div class="secao-res">
+        <span class="pequeno suave">Ou teste com um exemplo:</span>
+        <div class="chips" style="margin-top:.5rem">
+          {% for g in exemplos %}
+            <button type="button" class="chip" data-exemplo="{{ g.exemplo }}">{{ categorias_por_id[g.categoria].icone }} {{ g.titulo.split('(')[0].split('/')[0].strip() }}</button>
+          {% endfor %}
+        </div>
+      </div>
+      <div class="acoes">
+        <span class="privacidade">🔒 A mensagem é analisada e descartada. Nada é guardado.<br>Não cole senhas nem números de cartão.</span>
+        <button class="botao" type="submit">🔍 Verificar</button>
+      </div>
+    </form>
+
+    {% if resultado %}
+    {% set info = resultado.info %}
+    <section id="resultado" class="resultado card">
+      <div class="veredito v-{{ resultado.veredito }}">
+        <div class="icone">{{ info.emoji }}</div>
+        <div>
+          <h2>{{ info.rotulo }}</h2>
+          <p>{{ info.descricao }}</p>
+        </div>
+      </div>
+
+      <div class="medidor" aria-label="Nível de risco {{ resultado.pontuacao }} de 100">
+        <div class="barra"><div class="ponteiro" style="left: {{ resultado.pontuacao }}%"></div></div>
+        <div class="legenda"><span>Sem sinais</span><span>Nível de risco: <strong>{{ resultado.pontuacao }}/100</strong></span><span>Golpe</span></div>
+      </div>
+
+      {% if resultado.achados %}
+      <div class="secao-res">
+        <h3>Onde estão os sinais na mensagem</h3>
+        <div class="mensagem-marcada">{% for p in resultado.segmentos() %}{% if p.marcado %}<mark title="{{ p.dica }}">{{ p.texto }}</mark>{% else %}{{ p.texto }}{% endif %}{% endfor %}</div>
+        <p class="pequeno suave">Passe o mouse (ou toque) nos trechos destacados para ver o motivo.</p>
+      </div>
+
+      <div class="secao-res">
+        <h3>Sinais encontrados ({{ resultado.achados|length }})</h3>
+        <ul class="lista-sinais">
+          {% for a in resultado.achados %}
+          <li class="{{ 'critico' if a.sinal.critico }}">
+            <span class="marcador">{{ '⛔' if a.sinal.critico else '⚠️' }}</span>
+            <div><strong>{{ a.sinal.titulo }}</strong><span>{{ a.sinal.explicacao }}</span></div>
+          </li>
+          {% endfor %}
+          {% for c in resultado.combos %}
+          <li class="{{ 'critico' if c.critico }}">
+            <span class="marcador">🧩</span>
+            <div><strong>Combinação: {{ c.titulo }}</strong><span>{{ c.explicacao }}</span></div>
+          </li>
+          {% endfor %}
+        </ul>
+      </div>
+      {% endif %}
+
+      {% if resultado.positivos %}
+      <div class="secao-res">
+        <h3>Pontos que parecem legítimos</h3>
+        <ul class="itens suave">
+          {% for p in resultado.positivos %}<li>{{ p }}</li>{% endfor %}
+        </ul>
+        <p class="pequeno suave">Golpistas também copiam esses avisos. Eles reduzem um pouco o risco, mas não anulam um sinal grave.</p>
+      </div>
+      {% endif %}
+
+      {% if resultado.links %}
+      <div class="secao-res">
+        <h3>Links na mensagem</h3>
+        <ul class="itens">
+          {% for l in resultado.links %}
+          <li><code>{{ l.host }}</code> —
+            {% if l.oficial %}endereço oficial conhecido (mesmo assim, prefira digitá-lo você mesmo)
+            {% elif l.problemas %}<strong style="color:var(--golpe)">suspeito</strong>
+            {% else %}não reconhecido como oficial{% endif %}
+          </li>
+          {% endfor %}
+        </ul>
+      </div>
+      {% endif %}
+
+      <div class="secao-res">
+        <h3>O que fazer agora</h3>
+        <ol class="recomendacoes">
+          {% for r in resultado.recomendacoes %}<li>{{ r }}</li>{% endfor %}
+        </ol>
+      </div>
+
+      {% if resultado.golpes_relacionados %}
+      <div class="secao-res">
+        <h3>Parece com estes golpes</h3>
+        <div class="grade grade-cards">
+          {% for g in resultado.golpes_relacionados %}
+          <a class="card card-golpe" href="{{ url_for('golpe', golpe_id=g.id) }}">
+            <span class="etiqueta">{{ categorias_por_id[g.categoria].icone }} {{ categorias_por_id[g.categoria].nome }}</span>
+            <h3>{{ g.titulo }}</h3>
+            <p class="regra">💡 {{ g.regra_de_ouro }}</p>
+          </a>
+          {% endfor %}
+        </div>
+      </div>
+      {% endif %}
+
+      <p class="pequeno suave secao-res">Esta análise usa regras baseadas em golpes conhecidos e pode errar nos dois sentidos. Ela não substitui a confirmação pelo canal oficial.</p>
+    </section>
+    {% endif %}
+  </div>
+
+  <aside class="grade" style="align-content:start">
+    <div class="card">
+      <h3>🛡️ Regras de ouro</h3>
+      <ul class="regras">
+        {% for r in regras %}<li>{{ r }}</li>{% endfor %}
+      </ul>
+      <p style="margin-bottom:0"><a href="{{ url_for('dicas') }}">Ver todas as dicas →</a></p>
+    </div>
+    <div class="card">
+      <h3>📰 Alertas recentes</h3>
+      <ul class="noticias" id="alertas"><li class="suave pequeno">Carregando notícias…</li></ul>
+      <p style="margin-bottom:0"><a href="{{ url_for('pagina_alertas') }}">Mais alertas →</a></p>
+    </div>
+  </aside>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+  const campo = document.getElementById('texto');
+  const contador = document.getElementById('contador');
+  const atualizar = () => contador.textContent = campo.value.length + '/' + campo.maxLength;
+  campo.addEventListener('input', atualizar); atualizar();
+  document.querySelectorAll('[data-exemplo]').forEach(b => b.addEventListener('click', () => {
+    campo.value = b.dataset.exemplo; atualizar(); campo.focus();
+  }));
+
+  fetch('{{ url_for("api_alertas") }}').then(r => r.json()).then(itens => {
+    const ul = document.getElementById('alertas');
+    ul.innerHTML = '';
+    if (!itens.length) {
+      ul.innerHTML = '<li class="suave pequeno">Sem conexão com o serviço de notícias agora. O catálogo continua disponível.</li>';
+      return;
+    }
+    itens.slice(0, 5).forEach(n => {
+      const li = document.createElement('li');
+      const a = document.createElement('a');
+      a.href = n.link; a.target = '_blank'; a.rel = 'noopener'; a.textContent = n.titulo;
+      const s = document.createElement('small');
+      s.textContent = [n.fonte, n.data ? new Date(n.data).toLocaleDateString('pt-BR') : ''].filter(Boolean).join(' · ');
+      li.append(a, s); ul.append(li);
+    });
+  }).catch(() => {
+    document.getElementById('alertas').innerHTML = '<li class="suave pequeno">Não foi possível carregar os alertas.</li>';
+  });
+</script>
+{% endblock %}

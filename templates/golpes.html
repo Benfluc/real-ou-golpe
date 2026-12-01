@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% block titulo %}Principais golpes — Real ou Golpe?{% endblock %}
+{% block conteudo %}
+<section class="hero">
+  <h1>Os golpes <span class="degrade">mais comuns hoje</span></h1>
+  <p>{{ total }} golpes reunidos em um só lugar: como funcionam, como reconhecer e como se proteger.</p>
+</section>
+
+<form class="busca" method="get" action="{{ url_for('catalogo') }}">
+  <input type="search" name="q" value="{{ termo }}" placeholder="Busque por palavra: Pix, motoboy, advogado, CNH, WhatsApp…" aria-label="Buscar golpe">
+  {% if categoria %}<input type="hidden" name="categoria" value="{{ categoria }}">{% endif %}
+  <button class="botao secundario" type="submit">Buscar</button>
+</form>
+
+<div class="chips" style="margin-bottom:1.5rem">
+  <a class="chip {{ 'ativo' if not categoria }}" href="{{ url_for('catalogo', q=termo or None) }}">Todos</a>
+  {% for c in categorias %}
+  <a class="chip {{ 'ativo' if categoria == c.id }}" href="{{ url_for('catalogo', categoria=c.id, q=termo or None) }}">{{ c.icone }} {{ c.nome }}</a>
+  {% endfor %}
+</div>
+
+{% if golpes %}
+<div class="grade grade-cards">
+  {% for g in golpes %}
+  <a class="card card-golpe" href="{{ url_for('golpe', golpe_id=g.id) }}">
+    <div class="topo-card">
+      <span class="etiqueta">{{ categorias_por_id[g.categoria].icone }} {{ categorias_por_id[g.categoria].nome }}</span>
+      <span class="etiqueta {{ g.risco }}">{{ 'Risco alto' if g.risco == 'alto' else 'Risco médio' }}</span>
+    </div>
+    <h3>{{ g.titulo }}</h3>
+    <p>{{ g.resumo }}</p>
+    <p class="regra">💡 {{ g.regra_de_ouro }}</p>
+  </a>
+  {% endfor %}
+</div>
+{% else %}
+<div class="card"><p>Nenhum golpe encontrado para essa busca. Tente outra palavra ou <a href="{{ url_for('verificar') }}">verifique a mensagem que você recebeu</a>.</p></div>
+{% endif %}
+{% endblock %}

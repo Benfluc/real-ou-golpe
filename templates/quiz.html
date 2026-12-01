@@ -1,0 +1,85 @@
+{% extends "base.html" %}
+{% block titulo %}Quiz Real ou Golpe?{% endblock %}
+{% block conteudo %}
+<section class="hero">
+  <h1>Você sabe reconhecer? <span class="degrade">Real ou golpe?</span></h1>
+  <p>Leia cada situação e escolha. Nem tudo é golpe — o objetivo é aprender a diferença.</p>
+</section>
+
+<div class="quiz card" id="quiz">
+  <div class="quiz-progresso"><div id="barra" style="width:0%"></div></div>
+  <div id="pergunta">
+    <span class="etiqueta" id="canal">…</span>
+    <span class="pequeno suave" id="contagem" style="float:right"></span>
+    <p class="quiz-situacao" id="situacao">Carregando…</p>
+    <div class="quiz-botoes">
+      <button class="b-real" data-r="real">✅ Real</button>
+      <button class="b-golpe" data-r="golpe">🚨 Golpe</button>
+    </div>
+    <div class="quiz-feedback" id="feedback">
+      <strong id="fb-titulo"></strong>
+      <p id="fb-texto" style="margin:.4rem 0 .8rem"></p>
+      <a id="fb-link" class="pequeno" href="#" style="display:none">Saiba mais sobre este golpe →</a>
+      <div style="text-align:right"><button class="botao secundario" id="proxima">Próxima →</button></div>
+    </div>
+  </div>
+  <div id="final" style="display:none; text-align:center">
+    <h2>Resultado</h2>
+    <div class="placar" id="placar"></div>
+    <p id="mensagem-final" class="suave"></p>
+    <div class="chips" style="justify-content:center; margin-top:1rem">
+      <button class="botao" id="reiniciar">Jogar de novo</button>
+      <a class="botao secundario" href="{{ url_for('dicas') }}">Ver dicas</a>
+    </div>
+  </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+(async () => {
+  const urlGolpe = '{{ url_for("golpe", golpe_id="__ID__") }}';
+  const todas = await (await fetch('{{ url_for("api_quiz") }}')).json();
+  let perguntas, i, acertos;
+  const $ = id => document.getElementById(id);
+  const botoes = document.querySelectorAll('.quiz-botoes button');
+
+  function embaralhar(a) { a = a.slice(); for (let k = a.length - 1; k > 0; k--) { const j = Math.floor(Math.random() * (k + 1)); [a[k], a[j]] = [a[j], a[k]]; } return a; }
+  function iniciar() { perguntas = embaralhar(todas).slice(0, 10); i = 0; acertos = 0; $('final').style.display = 'none'; $('pergunta').style.display = ''; mostrar(); }
+  function mostrar() {
+    const p = perguntas[i];
+    $('canal').textContent = '📍 ' + p.canal;
+    $('contagem').textContent = (i + 1) + ' de ' + perguntas.length;
+    $('situacao').textContent = p.situacao;
+    $('barra').style.width = (i / perguntas.length * 100) + '%';
+    $('feedback').className = 'quiz-feedback';
+    botoes.forEach(b => b.disabled = false);
+  }
+  botoes.forEach(b => b.addEventListener('click', () => {
+    const p = perguntas[i];
+    const certo = b.dataset.r === p.resposta;
+    if (certo) acertos++;
+    botoes.forEach(x => x.disabled = true);
+    $('feedback').className = 'quiz-feedback ' + (certo ? 'certo' : 'errado');
+    $('fb-titulo').textContent = (certo ? '✔️ Acertou! ' : '✖️ Não foi dessa vez. ') + 'É ' + (p.resposta === 'golpe' ? 'GOLPE.' : 'REAL.');
+    $('fb-texto').textContent = p.explicacao;
+    if (p.golpe_id) { $('fb-link').href = urlGolpe.replace('__ID__', p.golpe_id); $('fb-link').style.display = ''; }
+    else { $('fb-link').style.display = 'none'; }
+  }));
+  $('proxima').addEventListener('click', () => {
+    i++;
+    if (i < perguntas.length) return mostrar();
+    $('barra').style.width = '100%';
+    $('pergunta').style.display = 'none';
+    $('final').style.display = '';
+    $('placar').textContent = acertos + '/' + perguntas.length;
+    const pct = acertos / perguntas.length;
+    $('mensagem-final').textContent = pct === 1 ? 'Perfeito! Você está craque. Compartilhe com quem precisa aprender.'
+      : pct >= .7 ? 'Muito bem! Revise as dicas para fechar as brechas.'
+      : 'Vale a pena revisar as dicas — golpistas contam com a pressa e a confiança.';
+  });
+  $('reiniciar').addEventListener('click', iniciar);
+  iniciar();
+})();
+</script>
+{% endblock %}
