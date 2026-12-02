@@ -2,7 +2,7 @@
 {% block titulo %}Sobre — Real ou Golpe?{% endblock %}
 {% block conteudo %}
 <section class="hero">
-  <h1>Como o <span class="degrade">Real ou Golpe?</span> funciona</h1>
+  <h1>Como o <span class="real">Real</span> ou <span class="golpe">Golpe?</span> funciona</h1>
 </section>
 
 <div class="grade grade-2">
@@ -25,6 +25,14 @@
     </div>
   </div>
   <aside class="grade" style="align-content:start">
+    <div class="card">
+      <h3>Por que isso importa</h3>
+      <ul class="numeros">
+        {% for e in estatisticas %}
+        <li><strong>{{ e.numero }}</strong> <span class="pequeno">{{ e.texto }}</span> <a class="pequeno" href="{{ e.url }}" target="_blank" rel="noopener">{{ e.fonte }}</a></li>
+        {% endfor %}
+      </ul>
+    </div>
     <div class="card">
       <h3>Privacidade</h3>
       <p class="suave">A mensagem é analisada no momento e não é armazenada. Mesmo assim, não cole senhas, números de cartão ou documentos.</p>

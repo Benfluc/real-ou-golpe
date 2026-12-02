@@ -54,15 +54,14 @@ def criar_app() -> Flask:
     def verificar():
         texto = request.form.get("texto", "") if request.method == "POST" else ""
         resultado = analisador.analisar(texto) if texto.strip() else None
-        exemplos = [g for g in base.golpes() if g["id"] in (
-            "falsa-central", "numero-novo", "whatsapp-clonado", "cnh-multa", "falso-advogado", "loja-falsa")]
+        rotulos = {"numero-novo": "Número novo", "falsa-central": "Falsa central",
+                   "link-ganhei-testa-ai": "Ganhei, testa aí", "cnh-multa": "Multa do Detran"}
+        exemplos = [{**base.golpe_por_id(g), "rotulo": r} for g, r in rotulos.items() if base.golpe_por_id(g)]
         return render_template(
             "verificar.html",
             texto=texto,
             resultado=resultado,
             exemplos=exemplos,
-            regras=base.carregar_dicas()["regras_de_ouro"],
-            estatisticas=base.carregar_catalogo().get("estatisticas", []),
             limite=analisador.LIMITE_CARACTERES,
         )
 
@@ -96,7 +95,9 @@ def criar_app() -> Flask:
 
     @app.route("/sobre")
     def sobre():
-        return render_template("sobre.html", n_sinais=len(analisador.SINAIS), n_combos=len(analisador.COMBOS))
+        return render_template("sobre.html", n_sinais=len(analisador.SINAIS), n_combos=len(analisador.COMBOS),
+                               n_golpes=len(base.golpes()),
+                               estatisticas=base.carregar_catalogo().get("estatisticas", []))
 
     # ----------------------------------------------------------------- API
     @app.post("/api/verificar")

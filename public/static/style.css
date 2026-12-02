@@ -63,7 +63,11 @@ main { padding: 2.2rem 0 4rem; }
 .hero { text-align: center; padding: 1.2rem 0 2rem; animation: subir .5s ease both; }
 .hero h1 { font-size: clamp(2rem, 4.6vw, 3rem); line-height: 1.12; letter-spacing: -.03em; margin: 0 0 .6rem; }
 .hero p { color: var(--texto-suave); font-size: 1.08rem; max-width: 680px; margin: 0 auto; }
-.degrade { color: var(--golpe); }
+.degrade, .golpe { color: var(--golpe); }
+.real { color: var(--ok); }
+.logo .real { color: var(--ok-escuro); }
+.coluna { max-width: 760px; margin: 0 auto; }
+.visualmente-oculto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
 .card {
   background: var(--superficie);
@@ -108,7 +112,7 @@ main { padding: 2.2rem 0 4rem; }
 /* ---------- verificador ---------- */
 .caixa-texto { position: relative; }
 textarea {
-  width: 100%; min-height: 190px; resize: vertical;
+  width: 100%; min-height: 170px; resize: vertical;
   font: inherit; font-size: 1.05rem; color: var(--texto);
   background: #fff; border: 1px solid var(--borda); border-radius: 10px;
   padding: 1rem 1.1rem; outline: none; transition: border-color .2s, box-shadow .2s;
@@ -116,7 +120,16 @@ textarea {
 textarea:focus { border-color: var(--azul-escuro); box-shadow: 0 0 0 3px rgba(169, 188, 208, .55); }
 .contador { position: absolute; right: .9rem; bottom: .6rem; font-size: .78rem; color: var(--texto-suave); }
 .acoes { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; margin-top: 1rem; }
-.privacidade { font-size: .85rem; color: var(--texto-suave); }
+.privacidade { font-size: .82rem; color: var(--texto-suave); margin: .9rem 0 0; }
+.exemplos { display: flex; flex-wrap: wrap; align-items: center; gap: .2rem .7rem; }
+.link-exemplo { background: none; border: 0; padding: 0; font: inherit; font-size: .88rem; color: var(--azul-escuro); cursor: pointer; text-decoration: underline; text-decoration-color: var(--borda); text-underline-offset: 3px; }
+.link-exemplo:hover { color: var(--texto); text-decoration-color: currentColor; }
+.detalhes summary { cursor: pointer; font-weight: 600; font-size: .95rem; color: var(--texto-suave); }
+.detalhes[open] summary { margin-bottom: .5rem; }
+.detalhes.mais { margin-top: .6rem; }
+.detalhes.mais summary { font-size: .9rem; color: var(--azul-escuro); }
+.numeros { list-style: none; padding: 0; margin: 0; display: grid; gap: .8rem; }
+.numeros strong { color: var(--golpe); font-size: 1.25rem; margin-right: .2rem; }
 
 .resultado { margin-top: 1.6rem; animation: subir .4s ease both; }
 .veredito {
@@ -151,8 +164,9 @@ textarea:focus { border-color: var(--azul-escuro); box-shadow: 0 0 0 3px rgba(16
 mark { background: rgba(155, 29, 32, .13); color: inherit; border-radius: 3px; padding: 0 .12rem; border-bottom: 2px solid var(--golpe); cursor: help; }
 
 .lista-sinais { list-style: none; padding: 0; margin: 0; display: grid; gap: .6rem; }
-.lista-sinais li { display: grid; grid-template-columns: auto 1fr; gap: .8rem; align-items: start; padding: .8rem 1rem; border-radius: 10px; background: #fff; border: 1px solid var(--borda-suave); }
-.lista-sinais li.critico { border-color: var(--golpe); border-left-width: 4px; }
+.lista-sinais li { display: grid; grid-template-columns: 1fr; gap: .8rem; align-items: start; padding: .8rem 1rem; border-radius: 10px; background: #fff; border: 1px solid var(--borda-suave); }
+.lista-sinais li { border-left: 3px solid var(--borda); }
+.lista-sinais li.critico { border-color: var(--borda-suave); border-left: 3px solid var(--golpe); }
 .lista-sinais .marcador { font-size: 1.2rem; }
 .lista-sinais strong { display: block; }
 .lista-sinais span { color: var(--texto-suave); font-size: .93rem; }

@@ -14,7 +14,7 @@
 <body>
   <header class="topo">
     <div class="container">
-      <a class="logo" href="{{ url_for('verificar') }}"><span class="selo">🛡️</span> Real ou <em>Golpe?</em></a>
+      <a class="logo" href="{{ url_for('verificar') }}"><span class="selo">🛡️</span><span><span class="real">Real</span> ou <em>Golpe?</em></span></a>
       <button class="botao-menu" aria-label="Abrir menu" onclick="document.querySelector('.menu').classList.toggle('aberto')">☰</button>
       <nav class="menu">
         <a href="{{ url_for('verificar') }}" class="{{ 'ativo' if pagina == 'verificar' }}">Verificar</a>
@@ -33,7 +33,7 @@
 
   <footer>
     <div class="container">
-      <span>🛡️ <strong>Real ou Golpe?</strong> — ferramenta educativa. Na dúvida, confirme sempre pelo canal oficial.</span>
+      <span><strong>Real ou Golpe?</strong> — ferramenta educativa. Na dúvida, confirme pelo canal oficial.</span>
       <span>Base atualizada em {{ atualizado_em }} · Emergência: 190 · INSS: 135</span>
     </div>
   </footer>

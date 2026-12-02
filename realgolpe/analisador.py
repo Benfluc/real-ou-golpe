@@ -574,7 +574,7 @@ SINAIS: tuple[Sinal, ...] = (
             r"\b(ganhei|ganhou|ganhamos|consegui|recebi|caiu|cairam|tirei|fiz|sacou|saquei)\b[^.!?\n]{0,25}" + DINHEIRO,
             r"\b(ganhei|ganhou|consegui|recebi|caiu)\b[^.!?\n]{0,25}\b(dinheiro|grana|pix|premio|bonus|saldo)\b",
         ),
-        contexto=r"\b(testa|teste|testar|tenta|tente|tentar|ve se|veja se|faz tambem|faca tambem|consegue tambem|consegue tbm|entra|entre|cadastra|cadastre|baixa|baixe|aproveita|aproveite|corre|link|site|aqui)\b",
+        contexto=r"\b(testa|teste|testar|tenta|tente|tentar|ve se|veja se|faz tambem|faca tambem|consegue tambem|consegue tbm|entra|entre|cadastra|cadastre|baixa|baixe|aproveita|aproveite|corre|link|site)\b",
         janela=120,
         checa_negacao=False,
         golpes=("link-ganhei-testa-ai", "apostas-plataforma-pagando", "golpe-tarefas"),
