@@ -16,6 +16,20 @@ from flask import Flask, abort, jsonify, render_template, request
 from realgolpe import alertas, analisador, base
 
 
+def versao_do_css(pasta_estatica: str) -> str:
+    """Número de versão para o link do CSS (evita cache antigo).
+
+    Localmente, usa o hash do arquivo. Na Vercel, a pasta public/ fica só na
+    CDN e NÃO vai junto com a função Python — o arquivo não existe aqui. Nesse
+    caso usa o commit do deploy, que também muda a cada publicação.
+    """
+    try:
+        with open(os.path.join(pasta_estatica, "style.css"), "rb") as arquivo:
+            return hashlib.md5(arquivo.read()).hexdigest()[:10]
+    except OSError:
+        return (os.environ.get("VERCEL_GIT_COMMIT_SHA") or os.environ.get("VERCEL_DEPLOYMENT_ID") or "1")[:10]
+
+
 def criar_app() -> Flask:
     # Os arquivos estáticos ficam em public/: na Vercel eles são servidos direto
     # pela CDN (em /static/...); localmente, o próprio Flask os entrega.
@@ -23,11 +37,7 @@ def criar_app() -> Flask:
     app.config["JSON_AS_ASCII"] = False
     app.json.ensure_ascii = False
 
-    # Versão do CSS (hash do conteúdo): muda a cada alteração e evita que
-    # navegadores e a CDN continuem servindo o arquivo antigo.
-    css = os.path.join(app.static_folder, "style.css")
-    with open(css, "rb") as arquivo:
-        versao_css = hashlib.md5(arquivo.read()).hexdigest()[:10]
+    versao_css = versao_do_css(app.static_folder)
 
     @app.context_processor
     def globais():

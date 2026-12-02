@@ -186,3 +186,23 @@ def test_legitimos_ampliados(texto):
 def test_nenhum_exemplo_do_catalogo_passa_sem_sinais():
     for g in base.golpes():
         assert analisador.analisar(g["exemplo"]).veredito != "sem_sinais", g["id"]
+
+
+# ------------------------------------------------- publicação na Vercel
+def test_app_sobe_sem_a_pasta_public(monkeypatch, tmp_path):
+    """Na Vercel, public/ não vai junto com a função: o app precisa subir mesmo assim."""
+    import app as modulo
+    monkeypatch.setenv("REAL_OU_GOLPE_OFFLINE", "1")
+    monkeypatch.setenv("VERCEL_GIT_COMMIT_SHA", "abc123def456")
+    assert modulo.versao_do_css(str(tmp_path / "nao-existe")) == "abc123def4"
+    original = modulo.Flask
+
+    def flask_sem_public(*args, **kwargs):
+        kwargs["static_folder"] = str(tmp_path / "nao-existe")
+        return original(*args, **kwargs)
+
+    monkeypatch.setattr(modulo, "Flask", flask_sem_public)
+    cliente = modulo.criar_app().test_client()
+    resp = cliente.get("/")
+    assert resp.status_code == 200
+    assert "style.css?v=abc123def4" in resp.get_data(as_text=True)
